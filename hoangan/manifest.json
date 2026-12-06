@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0516-402b1d",
-  "zipSha256": "402b1d75512c60ceeb7c951f77012da0934e4b740cec4f2f72c786ce4bf85d84",
-  "encSha256": "9b6f159b36983aa522930055df799e8271aeac70b7c1a29161d4c81be05bb0c6",
-  "sizeBytes": 201299,
-  "encSizeBytes": 201331,
+  "versionId": "20261207-0526-78baeb",
+  "zipSha256": "78baebad6ea424a393034d91935da9ee4a6ee9377e9ce5975fca90fd52326c7f",
+  "encSha256": "1e332e16c0a1006094f02904c65ca8c59125bf8c9df6af7d5620dd188c237395",
+  "sizeBytes": 201243,
+  "encSizeBytes": 201275,
   "fileCount": 5,
-  "updatedAt": "2026-12-06T22:16:03.716Z",
-  "note": "Smart Admin Teach + Hoi lai khi mo ho + Moi de cu + Bao het han"
+  "updatedAt": "2026-12-06T22:26:59.702Z",
+  "note": "Fix 4 ngam: Tat nhac VPS nham khach + Prefix ? + Bulletin Link + Khoa DM"
 }
