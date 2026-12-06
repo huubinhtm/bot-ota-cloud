@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0611-c09710",
-  "zipSha256": "c09710c0b30bd328832bacc6776b188d36b6350b368246630e5cb2db07dd382f",
-  "encSha256": "9aea3ee0c53f351c07e742a399f4a50d3dc820623c0d5ab2ce9179e68bc936f7",
-  "sizeBytes": 210003,
-  "encSizeBytes": 210035,
+  "versionId": "20261207-0643-8bdb08",
+  "zipSha256": "8bdb0865da718e6fb0e741fdb459b5162eec9b7688503c2a0ea5d700cb43a77c",
+  "encSha256": "be54068b73231e10c77d4917c47506e40e97e5384ec4a6a8e8bb33cf1ebf1b0e",
+  "sizeBytes": 214162,
+  "encSizeBytes": 214194,
   "fileCount": 6,
-  "updatedAt": "2026-12-06T23:11:58.784Z",
-  "note": "Tang toc phan hoi 1.5s + Bo qua nhom ngoai + Bat ten Meo & sang som + Gon thong bao update"
+  "updatedAt": "2026-12-06T23:43:06.644Z",
+  "note": "Dong bo 2 chieu AI <-> ?learnnow (soi kho, tu de link cu, them/xoa bang loi noi)"
 }
