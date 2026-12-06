@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0537-2d32d3",
-  "zipSha256": "2d32d31adbf1cfd6b7db0919869b54d65e0751be4dcbdc9c7ab2cfcc28f36f33",
-  "encSha256": "cf1ecdac2c40a34ec0693f6d0d799c52989d466086f8c9663e1ce71bf1305f6c",
-  "sizeBytes": 204373,
-  "encSizeBytes": 204405,
+  "versionId": "20261207-0555-4dd629",
+  "zipSha256": "4dd6299e069a83595f5a964ccc74315748f416fd6a3a3ef88ffd6e773f40323b",
+  "encSha256": "75a8a0edaa267697d8713978d815b82a10c4fbf3b22125a0208ed5550d4dbc0a",
+  "sizeBytes": 208852,
+  "encSizeBytes": 208884,
   "fileCount": 6,
-  "updatedAt": "2026-12-06T22:37:38.906Z",
-  "note": "Mo update di em moi nhom + Bao khoi dong lai hoan tat"
+  "updatedAt": "2026-12-06T22:55:52.122Z",
+  "note": "Hoc lom 22s khong can Reply + Loc dong thuan 2+ mem chong Troll"
 }
