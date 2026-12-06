@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0318-1db195",
-  "zipSha256": "1db195842ea61d034bd57f870c99447138822183463758411263de6553389dee",
-  "encSha256": "7710e86fcda10cf3555274b2d9e3ede5c7f840a346fffc1adaf5b438ba48e749",
-  "sizeBytes": 2736639,
-  "encSizeBytes": 2736671,
-  "fileCount": 445,
-  "updatedAt": "2026-12-06T20:18:00.861Z",
-  "note": "Full Clean Src 1.9.2 + Multi-Server AI Engine"
+  "versionId": "20261207-0421-786956",
+  "zipSha256": "7869564c5299429ee111250541723e994379cb38e43cb43d1b97de3f0ee402cd",
+  "encSha256": "26d77cc96858f84a84bf76478888a3b631d45af24923d982889614e4e768170d",
+  "sizeBytes": 196543,
+  "encSizeBytes": 196575,
+  "fileCount": 5,
+  "updatedAt": "2026-12-06T21:21:19.830Z",
+  "note": "Milo - Full SV Bin (Anh Coi) + Auto Enable 2 Groups"
 }
