@@ -1,0 +1,11 @@
+{
+  "slot": "hoangan",
+  "versionId": "20261207-0318-1db195",
+  "zipSha256": "1db195842ea61d034bd57f870c99447138822183463758411263de6553389dee",
+  "encSha256": "7710e86fcda10cf3555274b2d9e3ede5c7f840a346fffc1adaf5b438ba48e749",
+  "sizeBytes": 2736639,
+  "encSizeBytes": 2736671,
+  "fileCount": 445,
+  "updatedAt": "2026-12-06T20:18:00.861Z",
+  "note": "Full Clean Src 1.9.2 + Multi-Server AI Engine"
+}
