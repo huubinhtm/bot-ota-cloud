@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0421-786956",
-  "zipSha256": "7869564c5299429ee111250541723e994379cb38e43cb43d1b97de3f0ee402cd",
-  "encSha256": "26d77cc96858f84a84bf76478888a3b631d45af24923d982889614e4e768170d",
-  "sizeBytes": 196543,
-  "encSizeBytes": 196575,
+  "versionId": "20261207-0439-57e47f",
+  "zipSha256": "57e47ffec4aa3795db2545d333e392cb107806dbf7ea1904e0be33fa7755fc67",
+  "encSha256": "735855c36c7271b7851cf2932607b632d5ed7e2c605c5310607a2ba6846fbb26",
+  "sizeBytes": 196933,
+  "encSizeBytes": 196965,
   "fileCount": 5,
-  "updatedAt": "2026-12-06T21:21:19.830Z",
-  "note": "Milo - Full SV Bin (Anh Coi) + Auto Enable 2 Groups"
+  "updatedAt": "2026-12-06T21:39:38.461Z",
+  "note": "Fix Boss Binh UID 6458442821723631743 + DM Link Preview + Milo SV Bin"
 }
