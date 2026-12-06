@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0439-57e47f",
-  "zipSha256": "57e47ffec4aa3795db2545d333e392cb107806dbf7ea1904e0be33fa7755fc67",
-  "encSha256": "735855c36c7271b7851cf2932607b632d5ed7e2c605c5310607a2ba6846fbb26",
-  "sizeBytes": 196933,
-  "encSizeBytes": 196965,
+  "versionId": "20261207-0516-402b1d",
+  "zipSha256": "402b1d75512c60ceeb7c951f77012da0934e4b740cec4f2f72c786ce4bf85d84",
+  "encSha256": "9b6f159b36983aa522930055df799e8271aeac70b7c1a29161d4c81be05bb0c6",
+  "sizeBytes": 201299,
+  "encSizeBytes": 201331,
   "fileCount": 5,
-  "updatedAt": "2026-12-06T21:39:38.461Z",
-  "note": "Fix Boss Binh UID 6458442821723631743 + DM Link Preview + Milo SV Bin"
+  "updatedAt": "2026-12-06T22:16:03.716Z",
+  "note": "Smart Admin Teach + Hoi lai khi mo ho + Moi de cu + Bao het han"
 }
