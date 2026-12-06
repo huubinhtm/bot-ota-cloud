@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0526-78baeb",
-  "zipSha256": "78baebad6ea424a393034d91935da9ee4a6ee9377e9ce5975fca90fd52326c7f",
-  "encSha256": "1e332e16c0a1006094f02904c65ca8c59125bf8c9df6af7d5620dd188c237395",
-  "sizeBytes": 201243,
-  "encSizeBytes": 201275,
-  "fileCount": 5,
-  "updatedAt": "2026-12-06T22:26:59.702Z",
-  "note": "Fix 4 ngam: Tat nhac VPS nham khach + Prefix ? + Bulletin Link + Khoa DM"
+  "versionId": "20261207-0537-2d32d3",
+  "zipSha256": "2d32d31adbf1cfd6b7db0919869b54d65e0751be4dcbdc9c7ab2cfcc28f36f33",
+  "encSha256": "cf1ecdac2c40a34ec0693f6d0d799c52989d466086f8c9663e1ce71bf1305f6c",
+  "sizeBytes": 204373,
+  "encSizeBytes": 204405,
+  "fileCount": 6,
+  "updatedAt": "2026-12-06T22:37:38.906Z",
+  "note": "Mo update di em moi nhom + Bao khoi dong lai hoan tat"
 }
