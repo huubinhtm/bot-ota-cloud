@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-0131-c8313d",
-  "zipSha256": "c8313dc35377f5bed17cb913ad584f1336ab2f9bd03c2293b14fe7ab29e3840c",
-  "encSha256": "317a677e4583e9194a471ae2014d7534c9e63ad764a9d8fba77315954fd8d1eb",
-  "sizeBytes": 288147,
-  "encSizeBytes": 288179,
+  "versionId": "20261208-0148-b963fd",
+  "zipSha256": "b963fdcbfd3971c5de9128edcfa70dcb062c8cdee0bc0b58d58acd90ee3b2c7f",
+  "encSha256": "e08261bd6534e83b591854c496b953a628b227b23228b85594600f6bb5f2ee4d",
+  "sizeBytes": 297112,
+  "encSizeBytes": 297144,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T18:31:17.003Z",
-  "note": "Va 4 diem thuc chien: loc nhap hai cham, chong lon ngoi 3, siet tu bat cau khang dinh, unmute @All an the chu bot"
+  "updatedAt": "2026-12-07T18:48:28.263Z",
+  "note": "Sync 28 src group switches (tvm/18+/media bans/gameactive 0-Token) + live command.json map + safe QTV actions"
 }
