@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0757-fd249d",
-  "zipSha256": "fd249d6220f097a7f2440a5fcf3c79cd752519fbd7230f72c6d6d08fce096012",
-  "encSha256": "7714bee7f79beb44a1b9e80fc28a119474929b9a1dda0d1687e2e11ed54cc1f2",
-  "sizeBytes": 219208,
-  "encSizeBytes": 219240,
+  "versionId": "20261207-0829-11cc0f",
+  "zipSha256": "11cc0fae20b0002cf3c5556d65c209b53886991adf436d6bc0b722bda9a3065a",
+  "encSha256": "b8a9ac0e74fbd9ee3b5add0a694233eefbc44909c152f63ea6627a62c4dc7693",
+  "sizeBytes": 224157,
+  "encSizeBytes": 224189,
   "fileCount": 6,
-  "updatedAt": "2026-12-07T00:57:52.053Z",
-  "note": "Dieu khien ngam nhom tu xa trong chat rieng (?bot list / ?bot clean / ?bot off)"
+  "updatedAt": "2026-12-07T01:29:02.260Z",
+  "note": "Kho file game dam may 0MB (.ipa/.apk/.rar/.jar) + Khoa chong spam 15p + San sang NROBINSV2.ipa"
 }
