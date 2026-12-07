@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-2245-b4036a",
-  "zipSha256": "b4036aa93245c456ff51d1c69fb69482200394150c798d064c74953b69d48ce2",
-  "encSha256": "af9f1084903868bd1e910939eb82d70ff64e2c2c4e9d90be26090444b7b5b69b",
-  "sizeBytes": 246245,
-  "encSizeBytes": 246277,
+  "versionId": "20261207-2323-a7e07c",
+  "zipSha256": "a7e07c61693179a0d2ce1a0d0998035cca2cbf85a0c7ac0e23bfa268d3183300",
+  "encSha256": "3ae7b3cde2e6f4ec3b40b48f733ad78c772a25ec03e7c68db0d2d7d59992cd3a",
+  "sizeBytes": 256466,
+  "encSizeBytes": 256498,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T15:45:08.836Z",
-  "note": "Pheu 3 Nhip VPS Huu Binh TM (Doc gia song vpshuubinhtm.vn + Tool Resize Ctrl+F 90x80 + Ban don nong ve Zalo Boss Binh)"
+  "updatedAt": "2026-12-07T16:23:51.768Z",
+  "note": "Kho File Game Dam May 0MB + Bao Cao Tro Ly QTV + Bao Ve Nick VIP"
 }
