@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0743-7120a5",
-  "zipSha256": "7120a51edb0df90d2614a2fb4bb64fb160afbbe7863f2cf42e89e7470063d22b",
-  "encSha256": "027125417b84a4daf3520d340450fd6b10493c09ac2f6ee6f5ef7d5676a6c35e",
-  "sizeBytes": 217066,
-  "encSizeBytes": 217098,
+  "versionId": "20261207-0757-fd249d",
+  "zipSha256": "fd249d6220f097a7f2440a5fcf3c79cd752519fbd7230f72c6d6d08fce096012",
+  "encSha256": "7714bee7f79beb44a1b9e80fc28a119474929b9a1dda0d1687e2e11ed54cc1f2",
+  "sizeBytes": 219208,
+  "encSizeBytes": 219240,
   "fileCount": 6,
-  "updatedAt": "2026-12-07T00:43:11.175Z",
-  "note": "Bat them biet danh Mi / Mi oi / Be Mi cho Milo"
+  "updatedAt": "2026-12-07T00:57:52.053Z",
+  "note": "Dieu khien ngam nhom tu xa trong chat rieng (?bot list / ?bot clean / ?bot off)"
 }
