@@ -1,11 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0829-11cc0f",
-  "zipSha256": "11cc0fae20b0002cf3c5556d65c209b53886991adf436d6bc0b722bda9a3065a",
-  "encSha256": "b8a9ac0e74fbd9ee3b5add0a694233eefbc44909c152f63ea6627a62c4dc7693",
-  "sizeBytes": 224157,
-  "encSizeBytes": 224189,
-  "fileCount": 6,
-  "updatedAt": "2026-12-07T01:29:02.260Z",
-  "note": "Kho file game dam may 0MB (.ipa/.apk/.rar/.jar) + Khoa chong spam 15p + San sang NROBINSV2.ipa"
+  "versionId": "20261207-1212-84a359",
+  "zipSha256": "84a3597fe1a4b9200a8a461a7c334572f8e2a8f1116a0209c1b6fb48b461e976",
+  "encSha256": "0cf12217135c0b3c94da029c6978b4752b27ce428176ca77c26f33905fdac3ca",
+  "sizeBytes": 233007,
+  "encSizeBytes": 233039,
+  "fileCount": 7,
+  "autoApply": true,
+  "updatedAt": "2026-12-07T05:12:37.450Z",
+  "note": "Them khach so 2 SuperETCHI (Be Sunny + Giong TikTok BV074 + Key Vilao rieng + Full Co che & SK)"
 }
