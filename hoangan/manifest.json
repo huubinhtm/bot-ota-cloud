@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0728-e3f01c",
-  "zipSha256": "e3f01ca6bdda251a5cb4f1acb6f8960fac9c1ee475b9c6c475e4a9bf20703e4d",
-  "encSha256": "4ddbf2e24875bf0e1b0eddaeed93762d2653a8dbfe44ae011c4e4a5141acec6e",
-  "sizeBytes": 216886,
-  "encSizeBytes": 216918,
+  "versionId": "20261207-0743-7120a5",
+  "zipSha256": "7120a51edb0df90d2614a2fb4bb64fb160afbbe7863f2cf42e89e7470063d22b",
+  "encSha256": "027125417b84a4daf3520d340450fd6b10493c09ac2f6ee6f5ef7d5676a6c35e",
+  "sizeBytes": 217066,
+  "encSizeBytes": 217098,
   "fileCount": 6,
-  "updatedAt": "2026-12-07T00:28:43.274Z",
-  "note": "Cam nang tu giai thich co che cho QTV + Chong treo 9.5s + Mo mach 6 luot"
+  "updatedAt": "2026-12-07T00:43:11.175Z",
+  "note": "Bat them biet danh Mi / Mi oi / Be Mi cho Milo"
 }
