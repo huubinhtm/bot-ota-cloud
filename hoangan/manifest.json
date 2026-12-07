@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-2341-0d68f4",
-  "zipSha256": "0d68f495e9d08b91332a49cde203e149d66055c53f1df00e675098ca5d5b8f8e",
-  "encSha256": "9eac6ea5646b90125288c75778f712f58c3a7ef23c6699015ca73e003af30b1c",
-  "sizeBytes": 280710,
-  "encSizeBytes": 280742,
-  "fileCount": 8,
+  "versionId": "20261208-0113-1fe5f6",
+  "zipSha256": "1fe5f68c513ae0192a4c3086e3fc11e43c5389006284399a1915fbfce60093e2",
+  "encSha256": "5b799c31cb934a1d1161d8a41857d7a2eef71de2ee824743c1dcbfc411b4b570",
+  "sizeBytes": 299719,
+  "encSizeBytes": 299751,
+  "fileCount": 9,
   "autoApply": true,
-  "updatedAt": "2026-12-07T16:41:05.775Z",
-  "note": "Fix ro ri nhap Milo + Sunny hoi mem moi tai file + Giai thich lenh bye"
+  "updatedAt": "2026-12-07T18:13:03.080Z",
+  "note": "Fix 5 live bugs (Luna CoT, QTV Gia Bao name, night sleep spam & duty, self-mute & Meo beo, admin gian_doi) + 0MB Cloud Image & Video Vault"
 }
