@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-2209-fec091",
+  "versionId": "20261207-2210-fec091",
   "zipSha256": "fec091804872c889b5b408aa982b3c45a8517cf440e1a7c929ddc775db7b14bf",
-  "encSha256": "e0bf812c252c78cb5f0b81d4fb64f445d622502245692f17a376d9ca2b895b07",
+  "encSha256": "a24f8747c0637d4b1d14d53a25eca73ee4b2a5abb81ab2f4f4718d80be68551f",
   "sizeBytes": 239661,
   "encSizeBytes": 239693,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T15:09:48.627Z",
-  "note": "Khoa UID Admin + Chong noi de QTV + Chuyen gia tu van VPS Huu Binh TM"
+  "updatedAt": "2026-12-07T15:10:15.463Z",
+  "note": "Fix 7 loi phan quyen QTV Zalo, khoa ro ri nhom ngoai, lenh -bun/-lich & the huong dan"
 }
