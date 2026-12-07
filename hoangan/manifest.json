@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-1931-cddd32",
-  "zipSha256": "cddd324867fd3d2d47d4c3db9d8f0fae2e690e7e25fd41ef1762050c972c2eef",
-  "encSha256": "9fc5146547c6b8b4faf3fa50a64d49d87efa668ecfc2e38bbe14af78c5c5657e",
-  "sizeBytes": 239839,
-  "encSizeBytes": 239871,
+  "versionId": "20261207-2007-8f6de3",
+  "zipSha256": "8f6de31fd3bf7b7da81e6a6113a0da7b5605f8dbc309cb1488387faee56449b8",
+  "encSha256": "d78a651268ffc6672ff0bfd3478f631274c709df821d97c9fe7dbd77d08205dc",
+  "sizeBytes": 251024,
+  "encSizeBytes": 251056,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T12:31:16.566Z",
-  "note": "Fix TDZ ban the file game .ipa/.apk + Lenh ?gem files/sendfile/delfile + Huy cho day khi QTV hoi nguoc"
+  "updatedAt": "2026-12-07T13:07:45.160Z",
+  "note": "5-in-1 Da Server: So Cho ?cho 0-Token + Mat Than Anh Loi/Bill Nap @ChuSV + Rada Scam + Build 3 Toc + Don Tan Thu"
 }
