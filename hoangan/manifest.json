@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-1913-575c1f",
-  "zipSha256": "575c1f9a7351d4126fadeed4e7d9a9281bb70ff98a465b9382fe9556d10c0e07",
-  "encSha256": "a01d09bd638fd8cf87b12eadc9d134c3a93d95254c729c4b42d1a4547b320a56",
-  "sizeBytes": 238486,
-  "encSizeBytes": 238518,
+  "versionId": "20261207-1931-cddd32",
+  "zipSha256": "cddd324867fd3d2d47d4c3db9d8f0fae2e690e7e25fd41ef1762050c972c2eef",
+  "encSha256": "9fc5146547c6b8b4faf3fa50a64d49d87efa668ecfc2e38bbe14af78c5c5657e",
+  "sizeBytes": 239839,
+  "encSizeBytes": 239871,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T12:13:47.837Z",
-  "note": "Fix 5 loi hoi thoai & bat file + Tu doc file .txt cho QTV + Gan Auto-Update ngam tu GitHub"
+  "updatedAt": "2026-12-07T12:31:16.566Z",
+  "note": "Fix TDZ ban the file game .ipa/.apk + Lenh ?gem files/sendfile/delfile + Huy cho day khi QTV hoi nguoc"
 }
