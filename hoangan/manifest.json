@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0714-2f8f3a",
-  "zipSha256": "2f8f3a85de343877bca23223dd2d8dd6aceb12ecaebec96bc20fc7fac49c062c",
-  "encSha256": "31309a6803b57a8be8530702b8d533d76a1aebc9d6281d8642419859ce07c1c0",
-  "sizeBytes": 214672,
-  "encSizeBytes": 214704,
+  "versionId": "20261207-0728-e3f01c",
+  "zipSha256": "e3f01ca6bdda251a5cb4f1acb6f8960fac9c1ee475b9c6c475e4a9bf20703e4d",
+  "encSha256": "4ddbf2e24875bf0e1b0eddaeed93762d2653a8dbfe44ae011c4e4a5141acec6e",
+  "sizeBytes": 216886,
+  "encSizeBytes": 216918,
   "fileCount": 6,
-  "updatedAt": "2026-12-07T00:14:32.030Z",
-  "note": "Chong treo proxy 6p (timeout 9.5s) + Mo mach chat 6 luot + Bat chu meo don & chong dut mach"
+  "updatedAt": "2026-12-07T00:28:43.274Z",
+  "note": "Cam nang tu giai thich co che cho QTV + Chong treo 9.5s + Mo mach 6 luot"
 }
