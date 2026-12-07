@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-2134-f84f7c",
-  "zipSha256": "f84f7cdc7efa01fabe3b4f96bd85d366dcf716c8362cd80b59ca8c0a3d34dc63",
-  "encSha256": "d82beba402184ed74e29709d6c649dfeb224a3802fa58d24a089fbc8d03cf8cd",
-  "sizeBytes": 236261,
-  "encSizeBytes": 236293,
+  "versionId": "20261207-2209-fec091",
+  "zipSha256": "fec091804872c889b5b408aa982b3c45a8517cf440e1a7c929ddc775db7b14bf",
+  "encSha256": "e0bf812c252c78cb5f0b81d4fb64f445d622502245692f17a376d9ca2b895b07",
+  "sizeBytes": 239661,
+  "encSizeBytes": 239693,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T14:34:30.306Z",
-  "note": "Tich hop Mat Than Debug AI tu xa qua Zalo (debug / log / qa / ghim / test / live)"
+  "updatedAt": "2026-12-07T15:09:48.627Z",
+  "note": "Khoa UID Admin + Chong noi de QTV + Chuyen gia tu van VPS Huu Binh TM"
 }
