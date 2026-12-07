@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-1201-d3e284",
-  "zipSha256": "d3e28489c862b83cd4a50f3e8bbb98d6d98f21a386cf64ece1e1da9d78cbf5fe",
-  "encSha256": "9b0368bb151754c30c3234e506fdc0a4dd5097d93c689a07ffc9a9a50d6a9f11",
-  "sizeBytes": 215677,
-  "encSizeBytes": 215709,
+  "versionId": "20261207-1926-4776c3",
+  "zipSha256": "4776c316817f6288818f0f7f27216463441d87f797437eb860f5c6abec0e2589",
+  "encSha256": "0ef13a2031e56872f611c2535b37477880c525e8a0f5744d8955b274a73b1549",
+  "sizeBytes": 221195,
+  "encSizeBytes": 221227,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T05:01:42.995Z",
-  "note": "Tich hop Auto-OTA ngam tu GitHub + Bao cao khoi dong lai hoan tat"
+  "updatedAt": "2026-12-07T12:26:32.499Z",
+  "note": "Nang cap Gemini 4-in-1: Mat than anh loi game & Bill nap + Rada chong Scam + Hieu mach tranh luan + Tom tat nong"
 }
