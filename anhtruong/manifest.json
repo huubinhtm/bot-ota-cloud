@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-0002-b5c735",
-  "zipSha256": "b5c735964c6b61136a03847b7f949f06cbdf69d94a8d0f165db3bbadc7b88b66",
-  "encSha256": "e707f5a28096fa54a9e2f9741cb2e3fd0939c7c3627bf950aed9dcb2587dc8ca",
-  "sizeBytes": 273181,
-  "encSizeBytes": 273213,
+  "versionId": "20261208-0113-87e2eb",
+  "zipSha256": "87e2ebcd20797c80b28ef8e19ce90aba244583b48ceedf23308f4edd9d84631e",
+  "encSha256": "5555e45aa641eccbc0655f762b81a0f68cb465c8491768ac8cf74b8ccaacf2ee",
+  "sizeBytes": 284804,
+  "encSizeBytes": 284836,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T17:02:27.298Z",
-  "note": "Them kich ban 00h05 Bun nhong nheo tag Key Bac xin qua VPS ben anh Binh 🥺🥹"
+  "updatedAt": "2026-12-07T18:13:06.882Z",
+  "note": "Sync CoT filter, night duty & sleep guard, self-mute block, admin gian_doi block + 0MB Cloud Image & Video Vault"
 }
