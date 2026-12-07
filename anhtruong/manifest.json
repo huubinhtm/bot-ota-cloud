@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-1934-077e68",
-  "zipSha256": "077e6839be25a95c0f3714af5ed64bffbe7253ba2dc50a8e5c907056cc71cd3e",
-  "encSha256": "7efdbef5f065b924e377339a9fd34613c0e818fed4aeab22b644b00b9ecf14ed",
-  "sizeBytes": 221355,
-  "encSizeBytes": 221387,
+  "versionId": "20261207-1942-ab04f9",
+  "zipSha256": "ab04f96e170e48f4abcf99e714b48097b0d265d871e2831132a22b7efb3a36f8",
+  "encSha256": "089c022342fc2a78dfaf9c71bb13470c15f1ac34272d73c3eb81d203a997780d",
+  "sizeBytes": 226662,
+  "encSizeBytes": 226694,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T12:34:47.241Z",
-  "note": "Mo tu do cho dan cay mua ban TV/Acc + Chi bat Gia mao Admin & Link Phishing + Ho tro hoi GDTG"
+  "updatedAt": "2026-12-07T12:42:39.924Z",
+  "note": "Tich hop So Cho NRO 0-Token (-cho) + Cao thu Build Do/SPL 3 Toc + Don Tan Thu"
 }
