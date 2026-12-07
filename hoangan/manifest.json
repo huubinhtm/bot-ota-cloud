@@ -1,11 +1,11 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-0643-8bdb08",
-  "zipSha256": "8bdb0865da718e6fb0e741fdb459b5162eec9b7688503c2a0ea5d700cb43a77c",
-  "encSha256": "be54068b73231e10c77d4917c47506e40e97e5384ec4a6a8e8bb33cf1ebf1b0e",
-  "sizeBytes": 214162,
-  "encSizeBytes": 214194,
+  "versionId": "20261207-0714-2f8f3a",
+  "zipSha256": "2f8f3a85de343877bca23223dd2d8dd6aceb12ecaebec96bc20fc7fac49c062c",
+  "encSha256": "31309a6803b57a8be8530702b8d533d76a1aebc9d6281d8642419859ce07c1c0",
+  "sizeBytes": 214672,
+  "encSizeBytes": 214704,
   "fileCount": 6,
-  "updatedAt": "2026-12-06T23:43:06.644Z",
-  "note": "Dong bo 2 chieu AI <-> ?learnnow (soi kho, tu de link cu, them/xoa bang loi noi)"
+  "updatedAt": "2026-12-07T00:14:32.030Z",
+  "note": "Chong treo proxy 6p (timeout 9.5s) + Mo mach chat 6 luot + Bat chu meo don & chong dut mach"
 }
