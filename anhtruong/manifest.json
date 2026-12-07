@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-2328-76f45a",
-  "zipSha256": "76f45a698e2aaeb0291774fa6e2ead25d1f5e4d83bdd3b92611e243ca6cf5e69",
-  "encSha256": "3f2c69e2dec9237a03866b63e7b200e7a25b6d8c94a811e67fd0c30087b8dfc7",
-  "sizeBytes": 263698,
-  "encSizeBytes": 263730,
+  "versionId": "20261207-2341-eb2934",
+  "zipSha256": "eb2934d0934e91a8b695cafca853cae129222904a569d16b85824407ff92455e",
+  "encSha256": "52538c60ed8b12a5dd298c3785a4b681e740abcc52426456e844560991363d2c",
+  "sizeBytes": 268999,
+  "encSizeBytes": 269031,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T16:28:07.288Z",
-  "note": "Hen gio thuc thi that 00h00 (Khoa Box + Loa @All Sinh Nhat Dev Koi + Hat Voice + Tu mo khoa Box)"
+  "updatedAt": "2026-12-07T16:41:10.035Z",
+  "note": "Fix ro ri nhap + Nhan dien mem vao/roi nhom + Giai thich lenh bye"
 }
