@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-0113-1fe5f6",
-  "zipSha256": "1fe5f68c513ae0192a4c3086e3fc11e43c5389006284399a1915fbfce60093e2",
-  "encSha256": "5b799c31cb934a1d1161d8a41857d7a2eef71de2ee824743c1dcbfc411b4b570",
-  "sizeBytes": 299719,
-  "encSizeBytes": 299751,
+  "versionId": "20261208-0148-a2f7e9",
+  "zipSha256": "a2f7e97262f3b0897b93727a5fcf29dba2d256d30ac8150dfedc7e0025632722",
+  "encSha256": "7300bb821dc4b3f778806436bbd4ec60274afb20f4232451b850e9c3fc4b1efc",
+  "sizeBytes": 308985,
+  "encSizeBytes": 309017,
   "fileCount": 9,
   "autoApply": true,
-  "updatedAt": "2026-12-07T18:13:03.080Z",
-  "note": "Fix 5 live bugs (Luna CoT, QTV Gia Bao name, night sleep spam & duty, self-mute & Meo beo, admin gian_doi) + 0MB Cloud Image & Video Vault"
+  "updatedAt": "2026-12-07T18:48:24.255Z",
+  "note": "Wire all 28 src group switches (tvm/18+/media bans/gameactive 0-Token) + live command.json map + safe QTV actions (autolock/undo/tagall/kick)"
 }
