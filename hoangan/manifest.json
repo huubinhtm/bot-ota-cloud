@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-0148-a2f7e9",
-  "zipSha256": "a2f7e97262f3b0897b93727a5fcf29dba2d256d30ac8150dfedc7e0025632722",
-  "encSha256": "7300bb821dc4b3f778806436bbd4ec60274afb20f4232451b850e9c3fc4b1efc",
-  "sizeBytes": 308985,
-  "encSizeBytes": 309017,
+  "versionId": "20261208-0205-5dc80d",
+  "zipSha256": "5dc80d1e5b20acd7e492cf39ca404fd6421bbf89e1ae0c4e5ac69d326f110747",
+  "encSha256": "de432a3091cdf0bc417138310ad1a2ec7f6e66418a3d150c0e559ea9078a777e",
+  "sizeBytes": 310103,
+  "encSizeBytes": 310135,
   "fileCount": 9,
   "autoApply": true,
-  "updatedAt": "2026-12-07T18:48:24.255Z",
-  "note": "Wire all 28 src group switches (tvm/18+/media bans/gameactive 0-Token) + live command.json map + safe QTV actions (autolock/undo/tagall/kick)"
+  "updatedAt": "2026-12-07T19:05:46.782Z",
+  "note": "Harden 0-Token switch & QTV action guards against in-game/casual false positives + Reply-to-spammer kick + antisetup"
 }
