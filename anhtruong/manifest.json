@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-2341-eb2934",
-  "zipSha256": "eb2934d0934e91a8b695cafca853cae129222904a569d16b85824407ff92455e",
-  "encSha256": "52538c60ed8b12a5dd298c3785a4b681e740abcc52426456e844560991363d2c",
-  "sizeBytes": 268999,
-  "encSizeBytes": 269031,
+  "versionId": "20261208-0002-b5c735",
+  "zipSha256": "b5c735964c6b61136a03847b7f949f06cbdf69d94a8d0f165db3bbadc7b88b66",
+  "encSha256": "e707f5a28096fa54a9e2f9741cb2e3fd0939c7c3627bf950aed9dcb2587dc8ca",
+  "sizeBytes": 273181,
+  "encSizeBytes": 273213,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T16:41:10.035Z",
-  "note": "Fix ro ri nhap + Nhan dien mem vao/roi nhom + Giai thich lenh bye"
+  "updatedAt": "2026-12-07T17:02:27.298Z",
+  "note": "Them kich ban 00h05 Bun nhong nheo tag Key Bac xin qua VPS ben anh Binh 🥺🥹"
 }
