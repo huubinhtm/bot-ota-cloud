@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-1951-360336",
-  "zipSha256": "360336caa435e3d58281c419ee80b5581b39256ee2ab8ac4d1a66a2fe9cdb23b",
-  "encSha256": "ffdc2c7c30b93dbf7a14799d3cf2957c00f62d93b8d7cb1b1f2155cdc52bc6cb",
-  "sizeBytes": 228243,
-  "encSizeBytes": 228275,
+  "versionId": "20261207-2134-f84f7c",
+  "zipSha256": "f84f7cdc7efa01fabe3b4f96bd85d366dcf716c8362cd80b59ca8c0a3d34dc63",
+  "encSha256": "d82beba402184ed74e29709d6c649dfeb224a3802fa58d24a089fbc8d03cf8cd",
+  "sizeBytes": 236261,
+  "encSizeBytes": 236293,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T12:51:49.142Z",
-  "note": "Khoa 3 lop chong lo dong suy nghi nhap gpt-6-luna + Tu tay sach lich su nhap cu"
+  "updatedAt": "2026-12-07T14:34:30.306Z",
+  "note": "Tich hop Mat Than Debug AI tu xa qua Zalo (debug / log / qa / ghim / test / live)"
 }
