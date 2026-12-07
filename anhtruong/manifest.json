@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-0113-87e2eb",
-  "zipSha256": "87e2ebcd20797c80b28ef8e19ce90aba244583b48ceedf23308f4edd9d84631e",
-  "encSha256": "5555e45aa641eccbc0655f762b81a0f68cb465c8491768ac8cf74b8ccaacf2ee",
-  "sizeBytes": 284804,
-  "encSizeBytes": 284836,
+  "versionId": "20261208-0131-c8313d",
+  "zipSha256": "c8313dc35377f5bed17cb913ad584f1336ab2f9bd03c2293b14fe7ab29e3840c",
+  "encSha256": "317a677e4583e9194a471ae2014d7534c9e63ad764a9d8fba77315954fd8d1eb",
+  "sizeBytes": 288147,
+  "encSizeBytes": 288179,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T18:13:06.882Z",
-  "note": "Sync CoT filter, night duty & sleep guard, self-mute block, admin gian_doi block + 0MB Cloud Image & Video Vault"
+  "updatedAt": "2026-12-07T18:31:17.003Z",
+  "note": "Va 4 diem thuc chien: loc nhap hai cham, chong lon ngoi 3, siet tu bat cau khang dinh, unmute @All an the chu bot"
 }
