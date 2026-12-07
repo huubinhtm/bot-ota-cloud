@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-2210-23fabf",
-  "zipSha256": "23fabf5408703cecb41777303a40890edd0f4f825495848ca16ccaaceb08bef4",
-  "encSha256": "6ccdb30bb5ba4a7bf5088bd9bdbac844522dcc3e265530eee0175dc68e782479",
-  "sizeBytes": 255344,
-  "encSizeBytes": 255376,
+  "versionId": "20261207-2323-36ef66",
+  "zipSha256": "36ef66319a8639c03941c944a22edb6648e3f9163ca78b9fbc4b05e2732e8223",
+  "encSha256": "1ad1c9247c51c569388a0f829ec8e0aee87b40a39fb8c3f187ceba51712c2c61",
+  "sizeBytes": 274587,
+  "encSizeBytes": 274619,
   "fileCount": 8,
   "autoApply": true,
-  "updatedAt": "2026-12-07T15:10:19.734Z",
-  "note": "Fix 7 loi phan quyen QTV Zalo, loc nhap 3 lop Luna, lenh ?milo/?sunny cach ly, hook tan thu & the huong dan"
+  "updatedAt": "2026-12-07T16:23:56.361Z",
+  "note": "Dong Bo Ghim Dau Box 0-Token + Mat Than Debug Da SV + Bao Cao Tro Ly QTV + Bao Ve Nick VIP"
 }
