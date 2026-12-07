@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-2007-8f6de3",
-  "zipSha256": "8f6de31fd3bf7b7da81e6a6113a0da7b5605f8dbc309cb1488387faee56449b8",
-  "encSha256": "d78a651268ffc6672ff0bfd3478f631274c709df821d97c9fe7dbd77d08205dc",
-  "sizeBytes": 251024,
-  "encSizeBytes": 251056,
-  "fileCount": 7,
+  "versionId": "20261207-2210-23fabf",
+  "zipSha256": "23fabf5408703cecb41777303a40890edd0f4f825495848ca16ccaaceb08bef4",
+  "encSha256": "6ccdb30bb5ba4a7bf5088bd9bdbac844522dcc3e265530eee0175dc68e782479",
+  "sizeBytes": 255344,
+  "encSizeBytes": 255376,
+  "fileCount": 8,
   "autoApply": true,
-  "updatedAt": "2026-12-07T13:07:45.160Z",
-  "note": "5-in-1 Da Server: So Cho ?cho 0-Token + Mat Than Anh Loi/Bill Nap @ChuSV + Rada Scam + Build 3 Toc + Don Tan Thu"
+  "updatedAt": "2026-12-07T15:10:19.734Z",
+  "note": "Fix 7 loi phan quyen QTV Zalo, loc nhap 3 lop Luna, lenh ?milo/?sunny cach ly, hook tan thu & the huong dan"
 }
