@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261207-1201-2ea9f1",
-  "zipSha256": "2ea9f1cf46252c441a263ed8d2e28a8ba94b404c247ff76a98fb3ff08a4b7d03",
-  "encSha256": "8f91f0c71aed79ef883eefb87f162b9507d71825610a3f83bf9feff60fc705f2",
-  "sizeBytes": 215684,
-  "encSizeBytes": 215716,
+  "versionId": "20261207-1201-d3e284",
+  "zipSha256": "d3e28489c862b83cd4a50f3e8bbb98d6d98f21a386cf64ece1e1da9d78cbf5fe",
+  "encSha256": "9b0368bb151754c30c3234e506fdc0a4dd5097d93c689a07ffc9a9a50d6a9f11",
+  "sizeBytes": 215677,
+  "encSizeBytes": 215709,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T05:01:09.405Z",
+  "updatedAt": "2026-12-07T05:01:42.995Z",
   "note": "Tich hop Auto-OTA ngam tu GitHub + Bao cao khoi dong lai hoan tat"
 }
