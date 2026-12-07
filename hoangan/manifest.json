@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-1249-a9d80a",
-  "zipSha256": "a9d80ac27373d609f517fce008eff818ffc3b626dcc902ad22cc9e9d4aa86a2a",
-  "encSha256": "e88456e1fff81ed2f3894389e874020be4e4cdb74547c5310b8af28491007d7f",
-  "sizeBytes": 233929,
-  "encSizeBytes": 233961,
+  "versionId": "20261207-1913-575c1f",
+  "zipSha256": "575c1f9a7351d4126fadeed4e7d9a9281bb70ff98a465b9382fe9556d10c0e07",
+  "encSha256": "a01d09bd638fd8cf87b12eadc9d134c3a93d95254c729c4b42d1a4547b320a56",
+  "sizeBytes": 238486,
+  "encSizeBytes": 238518,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T05:49:37.983Z",
-  "note": "Bat them Sunny cho nhom 5 nguoi anh Cuong + Nang cap ?bot clean khoa ngam toan bo nhom ngoai luong"
+  "updatedAt": "2026-12-07T12:13:47.837Z",
+  "note": "Fix 5 loi hoi thoai & bat file + Tu doc file .txt cho QTV + Gan Auto-Update ngam tu GitHub"
 }
