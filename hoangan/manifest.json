@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-2323-36ef66",
-  "zipSha256": "36ef66319a8639c03941c944a22edb6648e3f9163ca78b9fbc4b05e2732e8223",
-  "encSha256": "1ad1c9247c51c569388a0f829ec8e0aee87b40a39fb8c3f187ceba51712c2c61",
-  "sizeBytes": 274587,
-  "encSizeBytes": 274619,
+  "versionId": "20261207-2341-0d68f4",
+  "zipSha256": "0d68f495e9d08b91332a49cde203e149d66055c53f1df00e675098ca5d5b8f8e",
+  "encSha256": "9eac6ea5646b90125288c75778f712f58c3a7ef23c6699015ca73e003af30b1c",
+  "sizeBytes": 280710,
+  "encSizeBytes": 280742,
   "fileCount": 8,
   "autoApply": true,
-  "updatedAt": "2026-12-07T16:23:56.361Z",
-  "note": "Dong Bo Ghim Dau Box 0-Token + Mat Than Debug Da SV + Bao Cao Tro Ly QTV + Bao Ve Nick VIP"
+  "updatedAt": "2026-12-07T16:41:05.775Z",
+  "note": "Fix ro ri nhap Milo + Sunny hoi mem moi tai file + Giai thich lenh bye"
 }
