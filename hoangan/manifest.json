@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261207-1212-84a359",
-  "zipSha256": "84a3597fe1a4b9200a8a461a7c334572f8e2a8f1116a0209c1b6fb48b461e976",
-  "encSha256": "0cf12217135c0b3c94da029c6978b4752b27ce428176ca77c26f33905fdac3ca",
-  "sizeBytes": 233007,
-  "encSizeBytes": 233039,
+  "versionId": "20261207-1249-a9d80a",
+  "zipSha256": "a9d80ac27373d609f517fce008eff818ffc3b626dcc902ad22cc9e9d4aa86a2a",
+  "encSha256": "e88456e1fff81ed2f3894389e874020be4e4cdb74547c5310b8af28491007d7f",
+  "sizeBytes": 233929,
+  "encSizeBytes": 233961,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T05:12:37.450Z",
-  "note": "Them khach so 2 SuperETCHI (Be Sunny + Giong TikTok BV074 + Key Vilao rieng + Full Co che & SK)"
+  "updatedAt": "2026-12-07T05:49:37.983Z",
+  "note": "Bat them Sunny cho nhom 5 nguoi anh Cuong + Nang cap ?bot clean khoa ngam toan bo nhom ngoai luong"
 }
