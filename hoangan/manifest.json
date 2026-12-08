@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-0205-5dc80d",
-  "zipSha256": "5dc80d1e5b20acd7e492cf39ca404fd6421bbf89e1ae0c4e5ac69d326f110747",
-  "encSha256": "de432a3091cdf0bc417138310ad1a2ec7f6e66418a3d150c0e559ea9078a777e",
-  "sizeBytes": 310103,
-  "encSizeBytes": 310135,
-  "fileCount": 9,
+  "versionId": "20261208-1243-bb1b73",
+  "zipSha256": "bb1b7333dd98fd78a712f132dfcc643079e1fa6f2eb30efb43b542cd717996d0",
+  "encSha256": "54917bf14be1efada551793218e8d9122469d8da46cf38bda3161ac08d86dfb8",
+  "sizeBytes": 333938,
+  "encSizeBytes": 333970,
+  "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-07T19:05:46.782Z",
-  "note": "Harden 0-Token switch & QTV action guards against in-game/casual false positives + Reply-to-spammer kick + antisetup"
+  "updatedAt": "2026-12-08T05:43:16.468Z",
+  "note": "Fix all 5 noon live Zalo bugs: SuperETCHI 20h00 Top cutoff + Admin obedience + real @Owner ping + overdue maint + 2-tier AI anti-nude (58%) + anti-spam wording + night game help + hush/lockbox"
 }
