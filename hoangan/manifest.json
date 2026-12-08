@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-1243-bb1b73",
-  "zipSha256": "bb1b7333dd98fd78a712f132dfcc643079e1fa6f2eb30efb43b542cd717996d0",
-  "encSha256": "54917bf14be1efada551793218e8d9122469d8da46cf38bda3161ac08d86dfb8",
-  "sizeBytes": 333938,
-  "encSizeBytes": 333970,
+  "versionId": "20261208-1503-35862a",
+  "zipSha256": "35862aeeffdb8f3024135829ddd12f3977dfeeea73f6e8544e4d6434011190a6",
+  "encSha256": "9933cb98bdd522308f429b59889cd4b8721c4a409ff9ddd2b4db3c5a3b772785",
+  "sizeBytes": 342081,
+  "encSizeBytes": 342113,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-08T05:43:16.468Z",
-  "note": "Fix all 5 noon live Zalo bugs: SuperETCHI 20h00 Top cutoff + Admin obedience + real @Owner ping + overdue maint + 2-tier AI anti-nude (58%) + anti-spam wording + night game help + hush/lockbox"
+  "updatedAt": "2026-12-08T08:03:55.677Z",
+  "note": "Nang cap giong van tu nhien Sunny & Milo (giam kkkk, icon ^^ @@ -,-, tu dem hong ho hi da nha), Sticker Zalo theo ngu canh, khoa kin Off-state va hen gio thong bao lap QTV"
 }
