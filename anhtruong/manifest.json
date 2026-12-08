@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-1647-1db33f",
-  "zipSha256": "1db33f32bbfebccaab98463e3d3896f70acc08bf1a005231d665455fdd0dc2c5",
-  "encSha256": "1e9d6ab708afd62acf1da8a29ba99f4f7df6177f5218919c90c2812af38254b8",
-  "sizeBytes": 318947,
-  "encSizeBytes": 318979,
+  "versionId": "20261208-1944-3a1bc5",
+  "zipSha256": "3a1bc5f24c50e86f4cf8a2066a93c2ecfb89cb4dfd9b83344382e31fefa4d713",
+  "encSha256": "eee840b35b8b024787996fe3c32177b2e4d58ab1c5a7bf1c71ea98d026f766af",
+  "sizeBytes": 327275,
+  "encSizeBytes": 327307,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-08T09:47:14.310Z",
-  "note": "Nang cap 4 muc chieu 08/12: Tag xanh thong minh, boc the link TestFlight Bacho Run beta, hieu loi go phim ibphon/Ioss/linh/wed/tbaybay, chan bam duoi Dev Koi"
+  "updatedAt": "2026-12-08T12:44:03.601Z",
+  "note": "Nang cap he thong huan luyen Bun bang tin nhan: Inbox rieng 1-1 cho Boss Binh & QTV, ngan Luat Ung Xu bat buoc, xem/sua/xoa theo so R/K, khoa loi Huu Binh TM"
 }
