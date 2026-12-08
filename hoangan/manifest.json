@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-1744-7b3974",
-  "zipSha256": "7b39742da5370c9acc8a00ef2dae340ddf045ef8bef50976e9768164bb0b2044",
-  "encSha256": "728644a5fa13dea96f07a53800b1e42f2c2c78c89a1014658fec705f119c099d",
-  "sizeBytes": 348374,
-  "encSizeBytes": 348406,
+  "versionId": "20261208-2052-082d0e",
+  "zipSha256": "082d0e479efb6090a9a248fad329c3dce95a29b86d6398e42782368e330ac748",
+  "encSha256": "5385d0488234cacb423e97520160a867671f010497528c46f3e32949f3f3ef5e",
+  "sizeBytes": 358096,
+  "encSizeBytes": 358128,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-08T10:44:28.462Z",
-  "note": "Mo mat Vision doc 100% Sticker che WebP & Sticker Zalo (messageCache + 302 CDN redirect) va chan nhan vo hop sua Milo / @Tag thanh vien khac"
+  "updatedAt": "2026-12-08T13:52:47.280Z",
+  "note": "Nâng cấp Sunny (SuperETCHI): nhường 100% khi mem @Tag Admin/người khác, chế độ Tém mồm 18p khi QTV nhắc nói ít lại, học ngầm ảnh BXH QTV không cắt ngang, giữ tên chủ SV ngôi thứ 3 & cập nhật chốt Top 08/12"
 }
