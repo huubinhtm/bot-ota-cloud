@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-1601-d2b610",
-  "zipSha256": "d2b610d79d07c2a0c691c3ab956fe4025b4a00138016619e6232d578c1baece1",
-  "encSha256": "7b4be461de3f5c01e97724392ce9d198bf5bb7f90cb5baa1724f1add47f6f14c",
-  "sizeBytes": 346260,
-  "encSizeBytes": 346292,
+  "versionId": "20261208-1744-7b3974",
+  "zipSha256": "7b39742da5370c9acc8a00ef2dae340ddf045ef8bef50976e9768164bb0b2044",
+  "encSha256": "728644a5fa13dea96f07a53800b1e42f2c2c78c89a1014658fec705f119c099d",
+  "sizeBytes": 348374,
+  "encSizeBytes": 348406,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-08T09:01:20.126Z",
-  "note": "Noi nguong chat 10 cau/2p & thay cau van mau mem mai theo vai Sunny/Milo, bat 0-Token lenh mo/cam chat mieng QTV, chong lo ?unmute & tri benh anh ma khi mute"
+  "updatedAt": "2026-12-08T10:44:28.462Z",
+  "note": "Mo mat Vision doc 100% Sticker che WebP & Sticker Zalo (messageCache + 302 CDN redirect) va chan nhan vo hop sua Milo / @Tag thanh vien khac"
 }
