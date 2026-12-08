@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-1219-29b2ff",
-  "zipSha256": "29b2ffa9afa0651a91e48dd3824e5c1130738dfce009f791f1ecd8cd1aa35e7a",
-  "encSha256": "2640667acb6a002ee1f7f83e02fb6506605462d5094361f0545c9ac8765c5bb1",
-  "sizeBytes": 310207,
-  "encSizeBytes": 310239,
+  "versionId": "20261208-1243-313255",
+  "zipSha256": "313255ae0ab9a4911c9cb782c2bccb3de3cad8352026055edaafc2a9675f7ec1",
+  "encSha256": "f84225715a3132394ac52c4153cd6652c0277bb001ac295ee2ed53c59b5c6c96",
+  "sizeBytes": 313240,
+  "encSizeBytes": 313272,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-08T05:19:56.975Z",
-  "note": "Nang cap 5 muc NRO Tuoi Tho 9X: va nhap Vision 1.24M, Update Yadart + chong troll 2+ mem, dong bo learnnow, chong dup kick/welcome, khoa an toan QTV"
+  "updatedAt": "2026-12-08T05:43:20.744Z",
+  "note": "Fix 11:33 Vision CoT leak + skip ae photo flex + suppress learnnow ios on crash + short @All bulletins + real @Owner ping + night game help"
 }
