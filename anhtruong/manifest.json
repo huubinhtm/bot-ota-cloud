@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-0205-b4968f",
-  "zipSha256": "b4968fe6113e3437c791aaa61abcb46faf4865c9b31039ccf78e0f0b79bc44b0",
-  "encSha256": "aa2c5df7c1987841d287d85cd77dcb584efa02d448347e0441550c1f1dc60ed9",
-  "sizeBytes": 297961,
-  "encSizeBytes": 297993,
+  "versionId": "20261208-1219-29b2ff",
+  "zipSha256": "29b2ffa9afa0651a91e48dd3824e5c1130738dfce009f791f1ecd8cd1aa35e7a",
+  "encSha256": "2640667acb6a002ee1f7f83e02fb6506605462d5094361f0545c9ac8765c5bb1",
+  "sizeBytes": 310207,
+  "encSizeBytes": 310239,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-07T19:05:50.965Z",
-  "note": "Sync hardened 0-Token switch & QTV action guards + Reply-to-spammer kick + antisetup"
+  "updatedAt": "2026-12-08T05:19:56.975Z",
+  "note": "Nang cap 5 muc NRO Tuoi Tho 9X: va nhap Vision 1.24M, Update Yadart + chong troll 2+ mem, dong bo learnnow, chong dup kick/welcome, khoa an toan QTV"
 }
