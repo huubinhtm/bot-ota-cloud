@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-1243-313255",
-  "zipSha256": "313255ae0ab9a4911c9cb782c2bccb3de3cad8352026055edaafc2a9675f7ec1",
-  "encSha256": "f84225715a3132394ac52c4153cd6652c0277bb001ac295ee2ed53c59b5c6c96",
-  "sizeBytes": 313240,
-  "encSizeBytes": 313272,
+  "versionId": "20261208-1647-1db33f",
+  "zipSha256": "1db33f32bbfebccaab98463e3d3896f70acc08bf1a005231d665455fdd0dc2c5",
+  "encSha256": "1e9d6ab708afd62acf1da8a29ba99f4f7df6177f5218919c90c2812af38254b8",
+  "sizeBytes": 318947,
+  "encSizeBytes": 318979,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-08T05:43:20.744Z",
-  "note": "Fix 11:33 Vision CoT leak + skip ae photo flex + suppress learnnow ios on crash + short @All bulletins + real @Owner ping + night game help"
+  "updatedAt": "2026-12-08T09:47:14.310Z",
+  "note": "Nang cap 4 muc chieu 08/12: Tag xanh thong minh, boc the link TestFlight Bacho Run beta, hieu loi go phim ibphon/Ioss/linh/wed/tbaybay, chan bam duoi Dev Koi"
 }
