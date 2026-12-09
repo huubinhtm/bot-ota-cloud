@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261208-2052-082d0e",
-  "zipSha256": "082d0e479efb6090a9a248fad329c3dce95a29b86d6398e42782368e330ac748",
-  "encSha256": "5385d0488234cacb423e97520160a867671f010497528c46f3e32949f3f3ef5e",
-  "sizeBytes": 358096,
-  "encSizeBytes": 358128,
+  "versionId": "20261209-1524-d40b61",
+  "zipSha256": "d40b615a69a996231a036073a6b1431243646df4b05efbaa2eb71eb861c7a396",
+  "encSha256": "1d154ecced73bd203f5c45f1f66b7849d771cfd63a215e26f71dc7c0a98ed011",
+  "sizeBytes": 368115,
+  "encSizeBytes": 368147,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-08T13:52:47.280Z",
-  "note": "Nâng cấp Sunny (SuperETCHI): nhường 100% khi mem @Tag Admin/người khác, chế độ Tém mồm 18p khi QTV nhắc nói ít lại, học ngầm ảnh BXH QTV không cắt ngang, giữ tên chủ SV ngôi thứ 3 & cập nhật chốt Top 08/12"
+  "updatedAt": "2026-12-09T08:24:25.737Z",
+  "note": "Big Update Sunny 09/12: check trực tiếp 5 bảng BXH superetchi.online/leaderboard, khóa timer lặp link live & chống cướp tải video, trị dứt điểm lộ dòng nháp/đè tên anh Cường/ghép nhầm @Tag, nạp full cơ chế mới 09/12 & tự xóa tri thức nhiễm sai BĐTT"
 }
