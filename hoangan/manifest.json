@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261210-2254-f059a7",
-  "zipSha256": "f059a7f21dcb70f988ffcdd60590f2e95f8d9ef347be87a12e72cc1d90f457d2",
-  "encSha256": "8bea37cd2a62fc3856f46647e3344f03bc6eca9661c1ad03c5901aa5246b5970",
-  "sizeBytes": 379262,
-  "encSizeBytes": 379294,
+  "versionId": "20261210-2329-7f3612",
+  "zipSha256": "7f361242c277540393f197b7124bbc6fa0c3486cec5879ccd57f235583944335",
+  "encSha256": "ac5cf0e43a9bed45eafb87b3d130104d420e2aa0276a1c54c5fc734c5c968475",
+  "sizeBytes": 385331,
+  "encSizeBytes": 385363,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-10T15:54:19.428Z",
-  "note": "Deep-debug 3 server (SuperETCHI, SV Bin, SV Boo): cach ly 100% tri nho session khi QTV chat song song 2 SV, chan 404 /download SV Boo & sua bang debug 3 server"
+  "updatedAt": "2026-12-10T16:29:12.794Z",
+  "note": "Doi giong Chi Chi SV Boo sang giong nu mien Nam Hoai My Neural (+12Hz, +7%) trong treo tron chu kieu long tieng hoat hinh HTV3 (0d, khong ngong, khong meo chipmunk)"
 }
