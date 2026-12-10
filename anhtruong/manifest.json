@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0215-413cda",
-  "zipSha256": "413cda35104e046c623752fcdd01321a8e22c6461815476717f03006966eabab",
-  "encSha256": "d74ccf25896802049bf848087a89f4317712f7be7593be129c97a5411a309de9",
-  "sizeBytes": 337707,
-  "encSizeBytes": 337739,
+  "versionId": "20261211-0311-975d12",
+  "zipSha256": "975d123cc12031b5de6e6e83c786ec8daa318b6e8d0fe7564e7516868beab7cb",
+  "encSha256": "3f283f9a32e95dd79ed34343cc8a89bd5f6b0face384cab628d48950467c4757",
+  "sizeBytes": 513506,
+  "encSizeBytes": 513538,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T19:15:31.291Z",
-  "note": "Ban va & Big Update 11/12: TestFlight mDaFeE8c App0001, va ro the GHIM_SV & CoT, cuu tan thu ca dem + tag dung mem, mute mieng, loc NSFW/kkkk, update co che 10-11/12, an danh xung"
+  "updatedAt": "2026-12-10T20:11:38.251Z",
+  "note": "Nang cap anh Welcome PTS tu nhien 2 nen Anime luon phien, Cong dong chinh thuc + chu ky Cloud VPS treo game 24/7 vpshuubinhtm.vn"
 }
