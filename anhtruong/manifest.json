@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0328-c383a8",
-  "zipSha256": "c383a8e2d6adf6dc9b020efefd833ce35604758dd24a369eaa85997730e8b0b7",
-  "encSha256": "e977a72ebc1f091938b1e8c6843aff0e3d87e6988436b1b9f83cd378669363fd",
-  "sizeBytes": 515842,
-  "encSizeBytes": 515874,
+  "versionId": "20261211-0347-919afc",
+  "zipSha256": "919afc7c133625e755fc592ed2f678165ed9eee093118a9edd7cfde017a8c956",
+  "encSha256": "088d70dee483747063ab7672dceab7b4687de6b4cae23d6b305d639e25aa67ac",
+  "sizeBytes": 518039,
+  "encSizeBytes": 518071,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T20:28:32.590Z",
-  "note": "Welcome PTS V2: Xoay ngau nhien Kieu A (VPSHUUBINHTM.VN) & Kieu B (VPSHuuBinhTM.vn) x 2 nen Anime + fix Bold Linux VPS"
+  "updatedAt": "2026-12-10T20:47:16.146Z",
+  "note": "Va 6 loi ngam AI: cach ly data-training nhom la + Vision khi Reply anh + sach lich su prompt + chan trung Tf 2 chu + quyen tool QTV"
 }
