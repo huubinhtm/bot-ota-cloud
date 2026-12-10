@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261210-2228-317baf",
-  "zipSha256": "317baf75c44a46f739c54f9733f0684110a1d2bf364838bd29226c067f781fa2",
-  "encSha256": "63ffea51f356346965d8c457e0f8233d039d00944fd5043532d91a4f31489f22",
-  "sizeBytes": 378554,
-  "encSizeBytes": 378586,
+  "versionId": "20261210-2242-cb8bd3",
+  "zipSha256": "cb8bd3f65d221f7298f6062c13c8b05bff4c44cce70ac9c361db1629cc27acb5",
+  "encSha256": "0d12207b58e4a70a615a2a3ffdaa92ac3b559346f0987327fb247008afa3f769",
+  "sizeBytes": 378693,
+  "encSizeBytes": 378725,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-10T15:28:09.777Z",
-  "note": "Cai AI Milo cho Ngoc Rong Boo (nhom bot zalo nr boo + Ngoc Rong Boo, tinh cach de thuong, giong Chi Chi, key Vilao NRO-Boo-AnhCoi) & mo tinh nang QTV day them ten goi Bot"
+  "updatedAt": "2026-12-10T15:42:56.933Z",
+  "note": "Fix giong Chi Chi tieng Viet chuan (BV562_streaming + anime pitch) va phat am Mi lo / Ngoc Rong Bu tron chu"
 }
