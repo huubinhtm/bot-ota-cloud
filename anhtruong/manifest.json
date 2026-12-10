@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0311-975d12",
-  "zipSha256": "975d123cc12031b5de6e6e83c786ec8daa318b6e8d0fe7564e7516868beab7cb",
-  "encSha256": "3f283f9a32e95dd79ed34343cc8a89bd5f6b0face384cab628d48950467c4757",
-  "sizeBytes": 513506,
-  "encSizeBytes": 513538,
+  "versionId": "20261211-0318-487998",
+  "zipSha256": "487998a2979101a6b17952a8e740521a5d3223fb17a44424a13d101851a62535",
+  "encSha256": "9caba6686704459799be7b379d84205c02dc3da94d7d879c160b592f76e0cfb8",
+  "sizeBytes": 514715,
+  "encSizeBytes": 514747,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T20:11:38.251Z",
-  "note": "Nang cap anh Welcome PTS tu nhien 2 nen Anime luon phien, Cong dong chinh thuc + chu ky Cloud VPS treo game 24/7 vpshuubinhtm.vn"
+  "updatedAt": "2026-12-10T20:18:31.145Z",
+  "note": "Mo rong kho 30 cau chao Welcome NRO xao bai khong trung + bien tau loi mo dau"
 }
