@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261208-1944-3a1bc5",
-  "zipSha256": "3a1bc5f24c50e86f4cf8a2066a93c2ecfb89cb4dfd9b83344382e31fefa4d713",
-  "encSha256": "eee840b35b8b024787996fe3c32177b2e4d58ab1c5a7bf1c71ea98d026f766af",
-  "sizeBytes": 327275,
-  "encSizeBytes": 327307,
+  "versionId": "20261211-0215-413cda",
+  "zipSha256": "413cda35104e046c623752fcdd01321a8e22c6461815476717f03006966eabab",
+  "encSha256": "d74ccf25896802049bf848087a89f4317712f7be7593be129c97a5411a309de9",
+  "sizeBytes": 337707,
+  "encSizeBytes": 337739,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-08T12:44:03.601Z",
-  "note": "Nang cap he thong huan luyen Bun bang tin nhan: Inbox rieng 1-1 cho Boss Binh & QTV, ngan Luat Ung Xu bat buoc, xem/sua/xoa theo so R/K, khoa loi Huu Binh TM"
+  "updatedAt": "2026-12-10T19:15:31.291Z",
+  "note": "Ban va & Big Update 11/12: TestFlight mDaFeE8c App0001, va ro the GHIM_SV & CoT, cuu tan thu ca dem + tag dung mem, mute mieng, loc NSFW/kkkk, update co che 10-11/12, an danh xung"
 }
