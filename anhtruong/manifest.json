@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0501-7ddab9",
-  "zipSha256": "7ddab9107bcf5ccbce2ec421fb5ea50aea86ec6b67f72953bb661bc1b9a9805d",
-  "encSha256": "54a1afba356d25a483a8101d20ab403382a915c3da30be94b2c63258fbd58148",
-  "sizeBytes": 538073,
-  "encSizeBytes": 538105,
+  "versionId": "20261211-0514-7935b1",
+  "zipSha256": "7935b1edfeb384c11f93030f499f66c7024fb77b038ffd14b01e2e64eb384d27",
+  "encSha256": "cb9342df68dcd35311b24013533519085ca9a6c54d23c7ee24014ecc8049b106",
+  "sizeBytes": 540409,
+  "encSizeBytes": 540441,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T22:01:09.000Z",
-  "note": "Tich hop SePay v1/v2 + VietQR mo o tien + nhan dien tien tip tra sua & nhac han VPS moc 21/12 tu dong"
+  "updatedAt": "2026-12-10T22:14:22.742Z",
+  "note": "Khoa bao mat ngan hang SePay: AES-256-GCM + chan ro ri log Zalo/Web + chong replay B9XTEST + chong dua luong & gia mao ten"
 }
