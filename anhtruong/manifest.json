@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0318-487998",
-  "zipSha256": "487998a2979101a6b17952a8e740521a5d3223fb17a44424a13d101851a62535",
-  "encSha256": "9caba6686704459799be7b379d84205c02dc3da94d7d879c160b592f76e0cfb8",
-  "sizeBytes": 514715,
-  "encSizeBytes": 514747,
+  "versionId": "20261211-0328-c383a8",
+  "zipSha256": "c383a8e2d6adf6dc9b020efefd833ce35604758dd24a369eaa85997730e8b0b7",
+  "encSha256": "e977a72ebc1f091938b1e8c6843aff0e3d87e6988436b1b9f83cd378669363fd",
+  "sizeBytes": 515842,
+  "encSizeBytes": 515874,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T20:18:31.145Z",
-  "note": "Mo rong kho 30 cau chao Welcome NRO xao bai khong trung + bien tau loi mo dau"
+  "updatedAt": "2026-12-10T20:28:32.590Z",
+  "note": "Welcome PTS V2: Xoay ngau nhien Kieu A (VPSHUUBINHTM.VN) & Kieu B (VPSHuuBinhTM.vn) x 2 nen Anime + fix Bold Linux VPS"
 }
