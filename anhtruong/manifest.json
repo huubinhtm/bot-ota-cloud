@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0405-6552c3",
-  "zipSha256": "6552c3c9647371d0d7ed8ebf0bf40e8bbf2cb54c3ea54801c117f90ef38bd2b4",
-  "encSha256": "d24ae666db1ef40da047ab85ade4c50083ae9e3bfdd1730843f1e03c24fcbfe4",
-  "sizeBytes": 520354,
-  "encSizeBytes": 520386,
+  "versionId": "20261211-0501-7ddab9",
+  "zipSha256": "7ddab9107bcf5ccbce2ec421fb5ea50aea86ec6b67f72953bb661bc1b9a9805d",
+  "encSha256": "54a1afba356d25a483a8101d20ab403382a915c3da30be94b2c63258fbd58148",
+  "sizeBytes": 538073,
+  "encSizeBytes": 538105,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T21:05:14.045Z",
-  "note": "Tang hinh 100% tren Zalo khach: chuyen toan bo Auto-OTA, nhat ky QTV day Bun, bao don VPS & dieu khien tu xa sang Bot Telegram rieng"
+  "updatedAt": "2026-12-10T22:01:09.000Z",
+  "note": "Tich hop SePay v1/v2 + VietQR mo o tien + nhan dien tien tip tra sua & nhac han VPS moc 21/12 tu dong"
 }
