@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261210-2242-cb8bd3",
-  "zipSha256": "cb8bd3f65d221f7298f6062c13c8b05bff4c44cce70ac9c361db1629cc27acb5",
-  "encSha256": "0d12207b58e4a70a615a2a3ffdaa92ac3b559346f0987327fb247008afa3f769",
-  "sizeBytes": 378693,
-  "encSizeBytes": 378725,
+  "versionId": "20261210-2254-f059a7",
+  "zipSha256": "f059a7f21dcb70f988ffcdd60590f2e95f8d9ef347be87a12e72cc1d90f457d2",
+  "encSha256": "8bea37cd2a62fc3856f46647e3344f03bc6eca9661c1ad03c5901aa5246b5970",
+  "sizeBytes": 379262,
+  "encSizeBytes": 379294,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-10T15:42:56.933Z",
-  "note": "Fix giong Chi Chi tieng Viet chuan (BV562_streaming + anime pitch) va phat am Mi lo / Ngoc Rong Bu tron chu"
+  "updatedAt": "2026-12-10T15:54:19.428Z",
+  "note": "Deep-debug 3 server (SuperETCHI, SV Bin, SV Boo): cach ly 100% tri nho session khi QTV chat song song 2 SV, chan 404 /download SV Boo & sua bang debug 3 server"
 }
