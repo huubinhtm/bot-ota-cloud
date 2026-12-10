@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0514-7935b1",
-  "zipSha256": "7935b1edfeb384c11f93030f499f66c7024fb77b038ffd14b01e2e64eb384d27",
-  "encSha256": "cb9342df68dcd35311b24013533519085ca9a6c54d23c7ee24014ecc8049b106",
-  "sizeBytes": 540409,
-  "encSizeBytes": 540441,
+  "versionId": "20261211-0551-98f623",
+  "zipSha256": "98f623fa03dd17829364426e4d51d0ddc476a09dfc59c8315a4540fcae272e39",
+  "encSha256": "3f9b39750ed3daf7cf234c03a201ee483f4b5a17109d6fbe2fb3e30ee410240c",
+  "sizeBytes": 546205,
+  "encSizeBytes": 546237,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T22:14:22.742Z",
-  "note": "Khoa bao mat ngan hang SePay: AES-256-GCM + chan ro ri log Zalo/Web + chong replay B9XTEST + chong dua luong & gia mao ten"
+  "updatedAt": "2026-12-10T22:51:17.836Z",
+  "note": "La chan chong Loan Tin / PR Server doi thu 2 tang 24/7 + tu don Nroblue 03:36 + chan lap learnnow & cuu mem anh dem"
 }
