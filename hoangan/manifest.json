@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261211-0659-d8ac8b",
-  "zipSha256": "d8ac8ba40a92798e4ceed5c1061cb9ded571f7b1b545d9a4cc8c42078d745c4e",
-  "encSha256": "84a9c408dac17147a74f8e82174ecd8e41964771d02b5a8f3d946b3b8fadc758",
-  "sizeBytes": 614240,
-  "encSizeBytes": 614272,
+  "versionId": "20261211-0730-92825c",
+  "zipSha256": "92825c3394a9555791088e10c4201564f30184a12f3058b61d01d0660a4b3323",
+  "encSha256": "b9af700c5aba394f7a632db2b62fda1f14ab952614c2b1a77cc663ad0ed6858e",
+  "sizeBytes": 618052,
+  "encSizeBytes": 618084,
   "fileCount": 11,
   "autoApply": true,
-  "updatedAt": "2026-12-10T23:59:38.596Z",
-  "note": "Big Update 5-trong-1 cho ca 3 SV (Bin + Boo + SuperETCHI): The Welcome 6 nen Anime 2D Dragon Ball, Tram dieu hanh Telegram @zlbottbha_bot, So tay 2 ngan [R]/[K] doc lap 3 SV, Pheu VPS tro ve Zalo OA & La chan 2 tang Anti Loan Tin"
+  "updatedAt": "2026-12-11T00:30:23.337Z",
+  "note": "Ban va Debug 10 loi ngam: phuc hoi the Kick/Block QTV, lien thong chong kick nham Bin-Boo chung chu Open toi nay, hang doi Telegram outbox + bat /start ngay tick dau, go so tay QTV khong can goi ten Bot, va dong bo ?learnnow khi sua K#"
 }
