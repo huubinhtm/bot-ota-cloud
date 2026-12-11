@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261211-0730-92825c",
-  "zipSha256": "92825c3394a9555791088e10c4201564f30184a12f3058b61d01d0660a4b3323",
-  "encSha256": "b9af700c5aba394f7a632db2b62fda1f14ab952614c2b1a77cc663ad0ed6858e",
-  "sizeBytes": 618052,
-  "encSizeBytes": 618084,
-  "fileCount": 11,
+  "versionId": "20261212-0147-9c1fec",
+  "zipSha256": "9c1fecaef018f0c7a2a2aa724cec01e838f3d4680210a3a84a8ab500e5e8876b",
+  "encSha256": "f9dd1fc2f3048dab32ddb37a8b89cbeec9a1109e87f91f785abd004a9c7e6ec2",
+  "sizeBytes": 660337,
+  "encSizeBytes": 660369,
+  "fileCount": 14,
   "autoApply": true,
-  "updatedAt": "2026-12-11T00:30:23.337Z",
-  "note": "Ban va Debug 10 loi ngam: phuc hoi the Kick/Block QTV, lien thong chong kick nham Bin-Boo chung chu Open toi nay, hang doi Telegram outbox + bat /start ngay tick dau, go so tay QTV khong can goi ten Bot, va dong bo ?learnnow khi sua K#"
+  "updatedAt": "2026-12-11T18:47:44.821Z",
+  "note": "Nang cap Open Ngoc Rong Boo 11/12: tu ban file Apk.apk/Pc.rar khi go apk/adr/pc cho Mem & QTV, tra the Preview to cho web/link, tu sua link tf/ios dinh ]], chan ?learnnow nhai QTV, khoa ??? & sua loc tu ma ban/mua/ban"
 }
