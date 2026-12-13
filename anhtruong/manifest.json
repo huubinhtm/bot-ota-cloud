@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261211-0551-98f623",
-  "zipSha256": "98f623fa03dd17829364426e4d51d0ddc476a09dfc59c8315a4540fcae272e39",
-  "encSha256": "3f9b39750ed3daf7cf234c03a201ee483f4b5a17109d6fbe2fb3e30ee410240c",
-  "sizeBytes": 546205,
-  "encSizeBytes": 546237,
+  "versionId": "20261214-0228-bc3885",
+  "zipSha256": "bc3885bde367012c522d50379fb83a9475435d862679f113d9b21277bd2237f1",
+  "encSha256": "1566b35badba5c7a421785ee88383b611fbda9b3186fbd3e8ada33e5229f2a47",
+  "sizeBytes": 549126,
+  "encSizeBytes": 549158,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-10T22:51:17.836Z",
-  "note": "La chan chong Loan Tin / PR Server doi thu 2 tang 24/7 + tu don Nroblue 03:36 + chan lap learnnow & cuu mem anh dem"
+  "updatedAt": "2026-12-13T19:28:32.501Z",
+  "note": "Va 5 muc 14/12: chan -1 mem & khoa lenh QTV + siet nham code + chuyen canh bao RAM sang Telegram + nap De Berus/Mabu gay/BTC3/Mua 2/NRSD"
 }
