@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261214-0228-bc3885",
-  "zipSha256": "bc3885bde367012c522d50379fb83a9475435d862679f113d9b21277bd2237f1",
-  "encSha256": "1566b35badba5c7a421785ee88383b611fbda9b3186fbd3e8ada33e5229f2a47",
-  "sizeBytes": 549126,
-  "encSizeBytes": 549158,
+  "versionId": "20261214-1643-fbd866",
+  "zipSha256": "fbd86654676c0b9006ee2f1f44fc35f156ceb2ce7b770b9f9ac5aac608f3ad01",
+  "encSha256": "81d8165ac636b4bd11f063d9d90fff1f41a3d9e68a0160c534e03a737a456a3d",
+  "sizeBytes": 551418,
+  "encSizeBytes": 551450,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-13T19:28:32.501Z",
-  "note": "Va 5 muc 14/12: chan -1 mem & khoa lenh QTV + siet nham code + chuyen canh bao RAM sang Telegram + nap De Berus/Mabu gay/BTC3/Mua 2/NRSD"
+  "updatedAt": "2026-12-14T09:43:59.654Z",
+  "note": "Va 5 muc chieu 14/12: bat goi Bun 1 chu + got tu sua nhap & chong tre queue + sua tag chuyen huong code + nap Ghim Top Nap Mua 2 & Nha Vua NRSD + Up thuc an/Osin DHVT/Hon BT + got duoi -gay"
 }
