@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261212-0147-9c1fec",
-  "zipSha256": "9c1fecaef018f0c7a2a2aa724cec01e838f3d4680210a3a84a8ab500e5e8876b",
-  "encSha256": "f9dd1fc2f3048dab32ddb37a8b89cbeec9a1109e87f91f785abd004a9c7e6ec2",
-  "sizeBytes": 660337,
-  "encSizeBytes": 660369,
+  "versionId": "20261216-0009-282a3c",
+  "zipSha256": "282a3ccd59562a0cdcf81c4a0731b463ba9107304944ad2b375277a931bedda2",
+  "encSha256": "e8190bb45bdcf4128617a5c81a8c0330b498ff3c7849edf799a5152fb4676a41",
+  "sizeBytes": 661086,
+  "encSizeBytes": 661118,
   "fileCount": 14,
   "autoApply": true,
-  "updatedAt": "2026-12-11T18:47:44.821Z",
-  "note": "Nang cap Open Ngoc Rong Boo 11/12: tu ban file Apk.apk/Pc.rar khi go apk/adr/pc cho Mem & QTV, tra the Preview to cho web/link, tu sua link tf/ios dinh ]], chan ?learnnow nhai QTV, khoa ??? & sua loc tu ma ban/mua/ban"
+  "updatedAt": "2026-12-15T17:09:50.571Z",
+  "note": "Cap nhat Sender ID moi cho Boss Binh (2008876271861986018), Quang Cuong (4949230734987715245) & Group ID moi (2119310576933436779) tren nick Bot moi + tu dong dong bo list_admin.json"
 }
