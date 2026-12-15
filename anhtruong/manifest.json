@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261214-1643-fbd866",
-  "zipSha256": "fbd86654676c0b9006ee2f1f44fc35f156ceb2ce7b770b9f9ac5aac608f3ad01",
-  "encSha256": "81d8165ac636b4bd11f063d9d90fff1f41a3d9e68a0160c534e03a737a456a3d",
-  "sizeBytes": 551418,
-  "encSizeBytes": 551450,
+  "versionId": "20261216-0237-2f52e4",
+  "zipSha256": "2f52e424e445ca0914e12a4fd7c326cfce76cea459b132a8898b372950c14568",
+  "encSha256": "c6b193ef420c97b465f9a2f7d8f5d4ed2e60ee2f04d185678227b190a1fa9050",
+  "sizeBytes": 557680,
+  "encSizeBytes": 557712,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-14T09:43:59.654Z",
-  "note": "Va 5 muc chieu 14/12: bat goi Bun 1 chu + got tu sua nhap & chong tre queue + sua tag chuyen huong code + nap Ghim Top Nap Mua 2 & Nha Vua NRSD + Up thuc an/Osin DHVT/Hon BT + got duoi -gay"
+  "updatedAt": "2026-12-15T19:37:50.546Z",
+  "note": "Cap nhat 5 muc 16/12: truc bao tri co gian thong minh (20-25s/42-46s + khoa 12p + tu xoa khi mo sv) + tach ro Up thuc an/99 manh/NV + giai thich dong bo Key QTV + Top NV Mua 2 tu NV 35 & code hen coidivin + loc alias @Bo Day"
 }
