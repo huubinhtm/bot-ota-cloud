@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261216-0043-608d17",
-  "zipSha256": "608d177bed38a2d852d958d1eb8da17c88bf7e3704f0786fc0b8d99e8e449108",
-  "encSha256": "13bd6bb0d058e14bec0c239a4ec94acd5401f5620c0f357462f770e3ba2668d9",
-  "sizeBytes": 682081,
-  "encSizeBytes": 682113,
+  "versionId": "20261216-0203-fa330e",
+  "zipSha256": "fa330e20aee4be1ae717d7f3a619e4cb7040940af2947361d9b891b47e089785",
+  "encSha256": "5f0ff0edcfef4f4fbda57b31a04500cf3a8a753608a38696aff5ca5582e93e36",
+  "sizeBytes": 684935,
+  "encSizeBytes": 684967,
   "fileCount": 17,
   "autoApply": true,
-  "updatedAt": "2026-12-15T17:43:42.508Z",
-  "note": "Tach rieng Quan tri Cap Cao theo tung Server khach thue (SuperETCHI vs SV Bin/Boo), cach ly ?add/?listadmin/?listgroups/?danhxung & tu dong chuyen ?learnnow + cai dat nhom sang Group ID moi"
+  "updatedAt": "2026-12-15T19:03:34.997Z",
+  "note": "Cap nhat SuperETCHI 16/12: go Phung Duc Thinh, don file mod loi truoc 15/12, nap kien thuc moi (Max CS 650k/32k, Ky gui TV, Top Nap 18/12, het X2, Ve trung thuong 100k, Rong 1s 1500 HN), bat ten Etchi/sunyy & reply the file"
 }
