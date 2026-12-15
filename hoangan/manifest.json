@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261216-0009-282a3c",
-  "zipSha256": "282a3ccd59562a0cdcf81c4a0731b463ba9107304944ad2b375277a931bedda2",
-  "encSha256": "e8190bb45bdcf4128617a5c81a8c0330b498ff3c7849edf799a5152fb4676a41",
-  "sizeBytes": 661086,
-  "encSizeBytes": 661118,
-  "fileCount": 14,
+  "versionId": "20261216-0043-608d17",
+  "zipSha256": "608d177bed38a2d852d958d1eb8da17c88bf7e3704f0786fc0b8d99e8e449108",
+  "encSha256": "13bd6bb0d058e14bec0c239a4ec94acd5401f5620c0f357462f770e3ba2668d9",
+  "sizeBytes": 682081,
+  "encSizeBytes": 682113,
+  "fileCount": 17,
   "autoApply": true,
-  "updatedAt": "2026-12-15T17:09:50.571Z",
-  "note": "Cap nhat Sender ID moi cho Boss Binh (2008876271861986018), Quang Cuong (4949230734987715245) & Group ID moi (2119310576933436779) tren nick Bot moi + tu dong dong bo list_admin.json"
+  "updatedAt": "2026-12-15T17:43:42.508Z",
+  "note": "Tach rieng Quan tri Cap Cao theo tung Server khach thue (SuperETCHI vs SV Bin/Boo), cach ly ?add/?listadmin/?listgroups/?danhxung & tu dong chuyen ?learnnow + cai dat nhom sang Group ID moi"
 }
