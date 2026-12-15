@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261216-0203-fa330e",
-  "zipSha256": "fa330e20aee4be1ae717d7f3a619e4cb7040940af2947361d9b891b47e089785",
-  "encSha256": "5f0ff0edcfef4f4fbda57b31a04500cf3a8a753608a38696aff5ca5582e93e36",
-  "sizeBytes": 684935,
-  "encSizeBytes": 684967,
-  "fileCount": 17,
+  "versionId": "20261216-0235-bbde10",
+  "zipSha256": "bbde10a15e3c4789dfb101dc295ddc23072d0bbb7bf27c7d54bfeab0b980971b",
+  "encSha256": "b944f67f84308b2e180e38236f061db522000617b242b3afee57f8a996ed5bbc",
+  "sizeBytes": 691606,
+  "encSizeBytes": 691638,
+  "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-15T19:03:34.997Z",
-  "note": "Cap nhat SuperETCHI 16/12: go Phung Duc Thinh, don file mod loi truoc 15/12, nap kien thuc moi (Max CS 650k/32k, Ky gui TV, Top Nap 18/12, het X2, Ve trung thuong 100k, Rong 1s 1500 HN), bat ten Etchi/sunyy & reply the file"
+  "updatedAt": "2026-12-15T19:35:54.449Z",
+  "note": "Red-Team Security Hardening 16/12: chan Zombie Admin khi tuoc QTV, khoa 36 lenh he thong/DM, chong kick/block/mute/unkey Chu SV, chan ?remove xoa nham index, chong path traversal & prompt injection VPS_ORDER"
 }
