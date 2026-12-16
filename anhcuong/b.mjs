@@ -170,10 +170,18 @@ async function main() {
   );
   console.log(`[4/6] DEPLOYED Sunny OTA ${manifest.versionId} (${entries.length} files)`);
 
-  // 5) Install node_modules if missing
+  // 5) Strip native C++ 'diskusage' from package.json & install node_modules if missing
+  const pkgPath = path.join(MAIKA_ROOT, "package.json");
+  if (fs.existsSync(pkgPath)) {
+    const pkg = JSON.parse(fs.readFileSync(pkgPath, "utf8").replace(/^\uFEFF/, ""));
+    if (pkg.dependencies?.diskusage) {
+      delete pkg.dependencies.diskusage;
+      fs.writeFileSync(pkgPath, JSON.stringify(pkg, null, 2), "utf8");
+    }
+  }
   if (!fs.existsSync(path.join(MAIKA_ROOT, "node_modules", "axios"))) {
     console.log("[5/6] Running npm install (PUPPETEER_SKIP_DOWNLOAD=true)...");
-    execSync("npm.cmd install --no-audit --no-fund", {
+    execSync("npm.cmd install --no-audit --no-fund --omit=optional", {
       cwd: MAIKA_ROOT,
       stdio: "inherit",
       env: {

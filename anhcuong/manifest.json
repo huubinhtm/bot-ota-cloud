@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261217-0008-9615a8",
-  "zipSha256": "9615a8e81625e0bdf04ec85f023a3c49e85bf247d4c483fba0243dde563bc87e",
-  "encSha256": "84068283aa7e325c67d81a1356d27926ee9db49d339f8c9c08658ddec8a4e8a9",
-  "sizeBytes": 3156539,
-  "encSizeBytes": 3156571,
+  "versionId": "20261217-0104-48803c",
+  "zipSha256": "48803cd3060a7db2895856cf6787fec81fcdfaa4a715b4a57f0b5107c8c2e029",
+  "encSha256": "5a4f2362f6e459f0b247d2fee2d99cf37a716cef4dc6a9271bcde7e1b5fe42d5",
+  "sizeBytes": 3156827,
+  "encSizeBytes": 3156859,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-16T17:08:07.715Z",
-  "note": "Nang gioi han muc Auto-OTA full src 1200 files cho VPS Sunny SuperETCHI"
+  "updatedAt": "2026-12-16T18:04:29.596Z",
+  "note": "Thay diskusage native C++ bang fs.promises.statfs cho Windows Server 2012 R2"
 }
