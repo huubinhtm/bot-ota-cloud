@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261216-0235-bbde10",
-  "zipSha256": "bbde10a15e3c4789dfb101dc295ddc23072d0bbb7bf27c7d54bfeab0b980971b",
-  "encSha256": "b944f67f84308b2e180e38236f061db522000617b242b3afee57f8a996ed5bbc",
-  "sizeBytes": 691606,
-  "encSizeBytes": 691638,
+  "versionId": "20261216-2252-40e68f",
+  "zipSha256": "40e68fd838a8eecec04a57dcc69408dcaace10ec96e0c81a2066087ac126e30a",
+  "encSha256": "72c40ff88dd3996d78f5df1d4b7bce8edc71e777a3fad8326168913e824a7908",
+  "sizeBytes": 692094,
+  "encSizeBytes": 692126,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-15T19:35:54.449Z",
-  "note": "Red-Team Security Hardening 16/12: chan Zombie Admin khi tuoc QTV, khoa 36 lenh he thong/DM, chong kick/block/mute/unkey Chu SV, chan ?remove xoa nham index, chong path traversal & prompt injection VPS_ORDER"
+  "updatedAt": "2026-12-16T15:52:03.978Z",
+  "note": "Cap nhat UID moi tren nick Coiii (7501841854423925042 Boss Binh, 48119670654041255 Coiii, 474041360004264844 Hoang Sang, Group Boo 4478702053892401934), hot-reload list_admin, ho tro uuid & prefix"
 }
