@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261217-0006-39625b",
-  "zipSha256": "39625b5f68c12a5115c977bbeb38a0d88faab253151f670e85ec234812ed7e60",
-  "encSha256": "8cf401d7dfe8c358d39f29fcf6249ba1b4a337677ed3cd020b85de2881d83963",
-  "sizeBytes": 3156540,
-  "encSizeBytes": 3156572,
+  "versionId": "20261217-0008-9615a8",
+  "zipSha256": "9615a8e81625e0bdf04ec85f023a3c49e85bf247d4c483fba0243dde563bc87e",
+  "encSha256": "84068283aa7e325c67d81a1356d27926ee9db49d339f8c9c08658ddec8a4e8a9",
+  "sizeBytes": 3156539,
+  "encSizeBytes": 3156571,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-16T17:06:28.043Z",
-  "note": "Khoi tao kenh Auto-OTA rieng anhcuong cho VPS Sunny SuperETCHI + Telegram @zlcuongbotetchi_bot"
+  "updatedAt": "2026-12-16T17:08:07.715Z",
+  "note": "Nang gioi han muc Auto-OTA full src 1200 files cho VPS Sunny SuperETCHI"
 }
