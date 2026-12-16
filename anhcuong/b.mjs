@@ -170,18 +170,28 @@ async function main() {
   );
   console.log(`[4/6] DEPLOYED Sunny OTA ${manifest.versionId} (${entries.length} files)`);
 
-  // 5) Strip native C++ 'diskusage' from package.json & install node_modules if missing
+  // 5) Strip native C++ 'diskusage' + override 'lzma-native' to prebuilt N-API 8.0.6 & install node_modules if missing
   const pkgPath = path.join(MAIKA_ROOT, "package.json");
   if (fs.existsSync(pkgPath)) {
     const pkg = JSON.parse(fs.readFileSync(pkgPath, "utf8").replace(/^\uFEFF/, ""));
+    let dirty = false;
     if (pkg.dependencies?.diskusage) {
       delete pkg.dependencies.diskusage;
+      dirty = true;
+    }
+    if (pkg.overrides?.["lzma-native"] !== "8.0.6") {
+      pkg.overrides = { ...(pkg.overrides || {}), "lzma-native": "8.0.6" };
+      dirty = true;
+    }
+    if (dirty) {
       fs.writeFileSync(pkgPath, JSON.stringify(pkg, null, 2), "utf8");
+      const lockPath = path.join(MAIKA_ROOT, "package-lock.json");
+      if (fs.existsSync(lockPath)) fs.unlinkSync(lockPath);
     }
   }
   if (!fs.existsSync(path.join(MAIKA_ROOT, "node_modules", "axios"))) {
     console.log("[5/6] Running npm install (PUPPETEER_SKIP_DOWNLOAD=true)...");
-    execSync("npm.cmd install --no-audit --no-fund --omit=optional", {
+    execSync("npm.cmd install --no-audit --no-fund", {
       cwd: MAIKA_ROOT,
       stdio: "inherit",
       env: {
