@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261217-1551-57fb10",
-  "zipSha256": "57fb10752ca5504e6aea89a2e690082dc7269d7b272e3dcd719492fea858a45e",
-  "encSha256": "5bea6c040a9c5f4e01536408f436a586043134d21285e7ae5cd084fb684a005c",
-  "sizeBytes": 567340,
-  "encSizeBytes": 567372,
+  "versionId": "20261217-1909-e2a4e7",
+  "zipSha256": "e2a4e7c0c08e3ee58bf7e1f3bde0e253b316318c77fbec6c18cdd1c0622bb358",
+  "encSha256": "e91dd31eb6cdef9336f580790f4f67d11ddec36dff644fe9497ea53f368365bf",
+  "sizeBytes": 568898,
+  "encSizeBytes": 568930,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-17T08:51:15.104Z",
-  "note": "Va khan 17/12: chan ket co asked_admin & tach co cho QTV + khoa mom tuc thi khi Sep quat/-mute + cat duoi kkkk/nhay + tang toc nhường -learnnow 0.1s + kem link Web/TF chao TVM + Hong ngoc/Linh thu/Vinahouse"
+  "updatedAt": "2026-12-17T12:09:39.341Z",
+  "note": "Deep Debug 17/12: va mat luu behaviorRules/pinnedNotesMeta + chong crash TVM tu vao link/thieu bizPkg + sua 46 regex bien tu tieng Viet + khoa sach timer ngam khi mute + va anti-nude ffmpeg/timer & DM log"
 }
