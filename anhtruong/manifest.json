@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261217-1909-e2a4e7",
-  "zipSha256": "e2a4e7c0c08e3ee58bf7e1f3bde0e253b316318c77fbec6c18cdd1c0622bb358",
-  "encSha256": "e91dd31eb6cdef9336f580790f4f67d11ddec36dff644fe9497ea53f368365bf",
-  "sizeBytes": 568898,
-  "encSizeBytes": 568930,
+  "versionId": "20261217-2033-539356",
+  "zipSha256": "539356136f46b9e2f56aa5b6e2a683be7c3525211624747aefb2ec4a5d954b21",
+  "encSha256": "e4d6555d700f3725ece20cb511f57ba43e9e82386a5b0d9c59f9bced958d233b",
+  "sizeBytes": 573508,
+  "encSizeBytes": 573540,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-17T12:09:39.341Z",
-  "note": "Deep Debug 17/12: va mat luu behaviorRules/pinnedNotesMeta + chong crash TVM tu vao link/thieu bizPkg + sua 46 regex bien tu tieng Viet + khoa sach timer ngam khi mute + va anti-nude ffmpeg/timer & DM log"
+  "updatedAt": "2026-12-17T13:33:16.043Z",
+  "note": "Va 7 loi thuc chien toi 17/12: chan tu Welcome chinh bot + tra chuan hang/diem ca nhan TopChat + bat goi Bun cuoi cau & chan phat lai code cu + full 13 code + bao tin Reply bi thu hoi + bat cau hoi loai de/san mabu & chan cho mom pt"
 }
