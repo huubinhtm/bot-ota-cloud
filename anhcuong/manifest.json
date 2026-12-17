@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261217-1145-f28a5c",
-  "zipSha256": "f28a5cb178dd99209b43ef38e8ac7634436bf20a19dacc3391118460f9a8a858",
-  "encSha256": "54ae1d45783265566bafb58564ce5ae89421a0434dc5d32f8bad24dbc39da19f",
-  "sizeBytes": 3162916,
-  "encSizeBytes": 3162948,
+  "versionId": "20261217-1423-8f0414",
+  "zipSha256": "8f0414c6981e56caa42dfc14420a605ec6cd5973f89e1bd2c310035cc80e349a",
+  "encSha256": "efb43424b6a12f1e23a79754e69796fa263a52e6a4f8e4d8de96a3f0851bd5dc",
+  "sizeBytes": 3167036,
+  "encSizeBytes": 3167068,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-17T04:45:47.202Z",
-  "note": "Ket hop AI + Tam hon con gai GenZ: phan xa Sunny oi -> oi em day / oi goi em gi day, @Sunny -> o sao day, nhip chat co hon"
+  "updatedAt": "2026-12-17T07:23:00.364Z",
+  "note": "Va loi cut ]] the GUI_FILE_GAME/NGHI, khoa xin nghi giua chung khi ho tro, nap Big Update 17/12 Da Thuc Tinh + trian16t12 + gop so nguoi quen"
 }
