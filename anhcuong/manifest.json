@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261217-0104-48803c",
-  "zipSha256": "48803cd3060a7db2895856cf6787fec81fcdfaa4a715b4a57f0b5107c8c2e029",
-  "encSha256": "5a4f2362f6e459f0b247d2fee2d99cf37a716cef4dc6a9271bcde7e1b5fe42d5",
-  "sizeBytes": 3156827,
-  "encSizeBytes": 3156859,
+  "versionId": "20261217-1134-6beff3",
+  "zipSha256": "6beff38c8bc7e617b42d78f54ba3bb8941eff5afe79532106d21994c32180b31",
+  "encSha256": "792407903338d0e07246ebfca4ac975202a5a259bc62828ec4ce61ce652cd88d",
+  "sizeBytes": 3161252,
+  "encSizeBytes": 3161284,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-16T18:04:29.596Z",
-  "note": "Thay diskusage native C++ bang fs.promises.statfs cho Windows Server 2012 R2"
+  "updatedAt": "2026-12-17T04:34:50.806Z",
+  "note": "Fix data.js Auto-OTA, loc sach data Bin/Boo giu 100% SuperETCHI, doi ten Sunny + chat ngan 2 bong bong & uk"
 }
