@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261216-2342-525729",
-  "zipSha256": "525729cce284ecaf9be62b69a60c21cb6dff42763b82d047b5d0747499a09165",
-  "encSha256": "30e8e9fb6f2a5aeb60f5cef59c9ba813fff2d5b6ff4f3558ddad8c194a831969",
-  "sizeBytes": 692948,
-  "encSizeBytes": 692980,
+  "versionId": "20261217-1423-c38236",
+  "zipSha256": "c382361cc31806ed3c985de7280a38c897994a06ece5022a68a1b4862fa74a25",
+  "encSha256": "7f3ff07104fd5131937b2cdb3e8d051e0b21a3278dbe5afc54031e7a43f6f6ab",
+  "sizeBytes": 695008,
+  "encSizeBytes": 695040,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-16T16:42:58.163Z",
-  "note": "Cap nhat UID moi anh Nam 1268499472111827379 & them ten goi Coi/Coiii cho Milo tren SV Bin + SV Boo"
+  "updatedAt": "2026-12-17T07:23:13.417Z",
+  "note": "Va loi cut ]] the GUI_FILE_GAME/NGHI & khoa xin nghi giua chung khi ho tro tren Milo"
 }
