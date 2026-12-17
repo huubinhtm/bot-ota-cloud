@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261217-1449-f3efd0",
-  "zipSha256": "f3efd076ea7d8be41db541903adbbbf5a0845df6832ad6d466cd924e5ef62bd2",
-  "encSha256": "fa584e5e85dcf960c8af23d978a8b7c9ffd18465fd821487a2fe47bd5dd0384a",
-  "sizeBytes": 695085,
-  "encSizeBytes": 695117,
+  "versionId": "20261217-2000-97946c",
+  "zipSha256": "97946cd95db9f2c84300b8380dae036a47153c65c4f658c1dc99c1d74885073b",
+  "encSha256": "c77468f59b644f22b3b7d14bae289be780acd7ee6135a8b781dff872e2f3c140",
+  "sizeBytes": 694691,
+  "encSizeBytes": 694723,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-17T07:49:00.564Z",
-  "note": "Dong bo bo loc oi thay cho o khi dap tieng goi"
+  "updatedAt": "2026-12-17T13:00:45.507Z",
+  "note": "Xoa sach toan bo ten va biet danh Meo / Meo Beo / Be Meo / Meo khoi Milo (SV Bin & SV Boo)"
 }
