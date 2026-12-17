@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261217-1423-8f0414",
-  "zipSha256": "8f0414c6981e56caa42dfc14420a605ec6cd5973f89e1bd2c310035cc80e349a",
-  "encSha256": "efb43424b6a12f1e23a79754e69796fa263a52e6a4f8e4d8de96a3f0851bd5dc",
-  "sizeBytes": 3167036,
-  "encSizeBytes": 3167068,
+  "versionId": "20261217-1448-4bc0b3",
+  "zipSha256": "4bc0b36de08fd4989dbf31a936f1588467d32dc3afab41f3a23b40f46811808c",
+  "encSha256": "0b6f2625fb8fb997f87a922ff729d167489cac2050b47a0d36588005da41167f",
+  "sizeBytes": 3166983,
+  "encSizeBytes": 3167015,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-17T07:23:00.364Z",
-  "note": "Va loi cut ]] the GUI_FILE_GAME/NGHI, khoa xin nghi giua chung khi ho tro, nap Big Update 17/12 Da Thuc Tinh + trian16t12 + gop so nguoi quen"
+  "updatedAt": "2026-12-17T07:48:51.378Z",
+  "note": "Sua triet de dap tieng goi @Sunny thanh oi / da oi em day (xoa sach o ngac nhien)"
 }
