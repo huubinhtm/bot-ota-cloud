@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261217-2000-97946c",
-  "zipSha256": "97946cd95db9f2c84300b8380dae036a47153c65c4f658c1dc99c1d74885073b",
-  "encSha256": "c77468f59b644f22b3b7d14bae289be780acd7ee6135a8b781dff872e2f3c140",
-  "sizeBytes": 694691,
-  "encSizeBytes": 694723,
+  "versionId": "20261219-0050-3352e5",
+  "zipSha256": "3352e54c244b3b8ba214e682a29b81f74cda3d164444f10019d66b09d0e4c5df",
+  "encSha256": "2af14cfba52d45a0322d32fcd07f9b8ee1f60d1644b9dbc4b4014e3c1be7ae89",
+  "sizeBytes": 697734,
+  "encSizeBytes": 697766,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-17T13:00:45.507Z",
-  "note": "Xoa sach toan bo ten va biet danh Meo / Meo Beo / Be Meo / Meo khoi Milo (SV Bin & SV Boo)"
+  "updatedAt": "2026-12-18T17:50:16.970Z",
+  "note": "Cap nhat SV Boo sau chot Top Open 18/12, sua anti-badword deo + mien tru atm Atomic, chan Coi lo, mo nhay ho tro cau hoi NRO & tat nhac spam khi mute"
 }
