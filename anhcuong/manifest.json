@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261219-0019-eade8f",
-  "zipSha256": "eade8f491948325f56a6b3f1a191b34074d56813cc2de7350bb3ba625476028f",
-  "encSha256": "c1526db97b42a3a2d97defed3118ba432c92267ea2684b4c967e32064088f11c",
-  "sizeBytes": 3181061,
-  "encSizeBytes": 3181093,
+  "versionId": "20261219-0034-d192fc",
+  "zipSha256": "d192fc51302194f46feac5720ec2770abc0a095b32769559481b9ae74dbda75a",
+  "encSha256": "0d797a285ce1e734fbd32bbfcf614c2105a82fbe10c33471fdefc4a955450944",
+  "sizeBytes": 3183043,
+  "encSizeBytes": 3183075,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-18T17:19:33.136Z",
-  "note": "Bat learnnow 24/7 tach 2 tin ||, tu dong bo day AI sang learnnow, add UID Chu SV Quang Cuong, phan cap quyen 3 tang, hieu tieng long tuat/de doa nguoc & cap nhat 18/12"
+  "updatedAt": "2026-12-18T17:34:46.040Z",
+  "note": "Deep-debug hardening: uu tien learnnow 24/7 ke ca khi tag @Sunny ban dem, ghi de 100% learnnow xuyen nhom, ho tro day code ko dau & giu nguyen unlearn"
 }
