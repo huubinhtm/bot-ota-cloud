@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261217-2033-539356",
-  "zipSha256": "539356136f46b9e2f56aa5b6e2a683be7c3525211624747aefb2ec4a5d954b21",
-  "encSha256": "e4d6555d700f3725ece20cb511f57ba43e9e82386a5b0d9c59f9bced958d233b",
-  "sizeBytes": 573508,
-  "encSizeBytes": 573540,
+  "versionId": "20261219-0050-5fc367",
+  "zipSha256": "5fc367390062778f55e35cd01a7f7aecfaef1ea31ecd2374c4f87069bf53b54f",
+  "encSha256": "ffae114de956bb17be4ed9c3139a036c9a8f5a85f9a9b1734e89f9b1236a1440",
+  "sizeBytes": 579767,
+  "encSizeBytes": 579799,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-17T13:33:16.043Z",
-  "note": "Va 7 loi thuc chien toi 17/12: chan tu Welcome chinh bot + tra chuan hang/diem ca nhan TopChat + bat goi Bun cuoi cau & chan phat lai code cu + full 13 code + bao tin Reply bi thu hoi + bat cau hoi loai de/san mabu & chan cho mom pt"
+  "updatedAt": "2026-12-18T17:50:17.175Z",
+  "note": "Ban cap nhat 19/12: khoi phuc 2951 diem Top 1 Dph & bao ve mem cu khoi anti-spam kick + khoa -gay & xoa/thu hoi tin that khi QTV bao xoa + nap full co che 18/12 (btri 23h, DHVT bo qua, map 12h, BTC2 15%, Ngoc Hong...) + tag xanh & gop tin"
 }
