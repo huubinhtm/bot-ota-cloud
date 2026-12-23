@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261219-0034-d192fc",
-  "zipSha256": "d192fc51302194f46feac5720ec2770abc0a095b32769559481b9ae74dbda75a",
-  "encSha256": "0d797a285ce1e734fbd32bbfcf614c2105a82fbe10c33471fdefc4a955450944",
-  "sizeBytes": 3183043,
-  "encSizeBytes": 3183075,
+  "versionId": "20261224-0623-94d300",
+  "zipSha256": "94d3002f01fd0358718351ccbe2195d49e358743bca9537ff4f7d60559528735",
+  "encSha256": "23dc28825eb73deb46491867a61486f8718272f532380d8c3a7942358a9e153b",
+  "sizeBytes": 3186814,
+  "encSizeBytes": 3186846,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-18T17:34:46.040Z",
-  "note": "Deep-debug hardening: uu tien learnnow 24/7 ke ca khi tag @Sunny ban dem, ghi de 100% learnnow xuyen nhom, ho tro day code ko dau & giu nguyen unlearn"
+  "updatedAt": "2026-12-23T23:23:35.122Z",
+  "note": "Fix lech tag @mention, chan huy nham lich bao tri, chan learnnow chen @QTV, doi link iOS 3QFt7YMh, them loi dan file PC, nang tone danh da dang yeu & update V2 + Dua Top 29/12"
 }
