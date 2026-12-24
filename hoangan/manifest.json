@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261224-1115-dbb7f2",
-  "zipSha256": "dbb7f29f6bcdba405965f75f2d3cbbdd47b91a1c3dc00f3be2057fb33b106c6a",
-  "encSha256": "1047db1302ad520315d4106e571256d5a03002be00a0977b2a5e3f92259ebeb2",
-  "sizeBytes": 700396,
-  "encSizeBytes": 700428,
+  "versionId": "20261224-1136-e00612",
+  "zipSha256": "e00612e2868b7515428ea1d0de9361cb6aab1254c49c39e9979ca9ca6e46bd03",
+  "encSha256": "01084ffaf7d61e862f42e0b5fbdf4f15ece439464e7e65a5823d3ec6b28b67f4",
+  "sizeBytes": 700863,
+  "encSizeBytes": 700895,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-24T04:15:56.802Z",
-  "note": "Update 24/12 Milo Welcome: gan khung chu huong dan TVM tag xanh + link tai + goi y go code + luu vinh vien + tat link preview + tu bat welcomeGroup cho ca SV Boo & SV Bin"
+  "updatedAt": "2026-12-24T04:36:27.313Z",
+  "note": "Debug 24/12 Milo Welcome (4 loi ngam): dedup 60s chong Zalo ban trung JOIN, fallback groupName tu groupSettings cho box Bin moi, loc ky tu xuong dong/@All trong ten TVM & auto-retry bo mention neu Zalo tu choi"
 }
