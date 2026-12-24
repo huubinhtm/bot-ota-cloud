@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261219-0050-5fc367",
-  "zipSha256": "5fc367390062778f55e35cd01a7f7aecfaef1ea31ecd2374c4f87069bf53b54f",
-  "encSha256": "ffae114de956bb17be4ed9c3139a036c9a8f5a85f9a9b1734e89f9b1236a1440",
-  "sizeBytes": 579767,
-  "encSizeBytes": 579799,
+  "versionId": "20261224-1012-9c1e62",
+  "zipSha256": "9c1e621b62f51ff27687ea37a675e34d9f09a3b47ff97315a0febcdd65dcb80c",
+  "encSha256": "63de2a49d9f1067797a3f8029313ad6efd32eaa458d8af5cbc671b9b9f4e15fd",
+  "sizeBytes": 581035,
+  "encSizeBytes": 581067,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-18T17:50:17.175Z",
-  "note": "Ban cap nhat 19/12: khoi phuc 2951 diem Top 1 Dph & bao ve mem cu khoi anti-spam kick + khoa -gay & xoa/thu hoi tin that khi QTV bao xoa + nap full co che 18/12 (btri 23h, DHVT bo qua, map 12h, BTC2 15%, Ngoc Hong...) + tag xanh & gop tin"
+  "updatedAt": "2026-12-24T03:12:45.332Z",
+  "note": "Cap nhat 24/12: sua anti-nude chong xoa nham anh game + khoa spam -stk & bo xung bo + update TF 2VMHxkzF (Bacho Run) + nap full thong bao 24/12 (btri 21h, chot top 18h 02/01, SK Tet 03/01, nang de Mabu thao do) + fix quote link, hua xoa tin, dau ** va -vdgirl"
 }
