@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261224-1041-1e3ae7",
-  "zipSha256": "1e3ae70756df77086e44a441970a61184daaed252c4d16eb422a5ee1ef2e6a7b",
-  "encSha256": "a879a6dc473db1615c9f2720e8c2ce1d4de9197d35be82d67a0b44a1fa632750",
-  "sizeBytes": 697900,
-  "encSizeBytes": 697932,
+  "versionId": "20261224-1115-dbb7f2",
+  "zipSha256": "dbb7f29f6bcdba405965f75f2d3cbbdd47b91a1c3dc00f3be2057fb33b106c6a",
+  "encSha256": "1047db1302ad520315d4106e571256d5a03002be00a0977b2a5e3f92259ebeb2",
+  "sizeBytes": 700396,
+  "encSizeBytes": 700428,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-24T03:41:51.424Z",
-  "note": "Fix 24/12 Milo: chan @Dev Koi thanh @All, tat bao gia mao oan Quyen, chan loi tu mute minh, bo tu Mi mien Trung, sua badword stk/Ditmemay, chan auto-code khi than & nap KB 24/12 (Diem Boss Kame, Friza, MTV NV24, Full set TL/HD)"
+  "updatedAt": "2026-12-24T04:15:56.802Z",
+  "note": "Update 24/12 Milo Welcome: gan khung chu huong dan TVM tag xanh + link tai + goi y go code + luu vinh vien + tat link preview + tu bat welcomeGroup cho ca SV Boo & SV Bin"
 }
