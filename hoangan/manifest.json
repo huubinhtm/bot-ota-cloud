@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20261219-0050-3352e5",
-  "zipSha256": "3352e54c244b3b8ba214e682a29b81f74cda3d164444f10019d66b09d0e4c5df",
-  "encSha256": "5637f5d69d58fcd814d19910100038e3944baca9a987301fdddf6ce6b82444f2",
-  "sizeBytes": 697734,
-  "encSizeBytes": 697766,
+  "versionId": "20261224-1041-1e3ae7",
+  "zipSha256": "1e3ae70756df77086e44a441970a61184daaed252c4d16eb422a5ee1ef2e6a7b",
+  "encSha256": "a879a6dc473db1615c9f2720e8c2ce1d4de9197d35be82d67a0b44a1fa632750",
+  "sizeBytes": 697900,
+  "encSizeBytes": 697932,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-18T17:50:46.364Z",
-  "note": "Cap nhat SV Boo sau chot Top Open 18/12, sua anti-badword deo + mien tru atm Atomic, chan Coi lo, mo nhay ho tro cau hoi NRO & tat nhac spam khi mute"
+  "updatedAt": "2026-12-24T03:41:51.424Z",
+  "note": "Fix 24/12 Milo: chan @Dev Koi thanh @All, tat bao gia mao oan Quyen, chan loi tu mute minh, bo tu Mi mien Trung, sua badword stk/Ditmemay, chan auto-code khi than & nap KB 24/12 (Diem Boss Kame, Friza, MTV NV24, Full set TL/HD)"
 }
