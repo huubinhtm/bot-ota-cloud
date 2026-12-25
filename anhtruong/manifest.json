@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261226-0051-b9d9ad",
-  "zipSha256": "b9d9ad9681f6518c932ae883ae272a010aceb56537d4fa4e80f9be0510b63065",
-  "encSha256": "ee4f25dd91ee7ba099a8a395cd54beb0f64ddd1d8775f13abc612392159e4402",
-  "sizeBytes": 583639,
-  "encSizeBytes": 583671,
+  "versionId": "20261226-0110-0633db",
+  "zipSha256": "0633dbbae5afc405a2a470b2c8e0cae265efbfb083730f6c3294f2346842574c",
+  "encSha256": "324292fd100e722d6131da70aaeab1f5da84d978b7ce8ca273718a5c32245252",
+  "sizeBytes": 585700,
+  "encSizeBytes": 585732,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-25T17:51:15.510Z",
-  "note": "Cap nhat 26/12: them Cach B tu gioi thieu lan dau + fix uu tien cong my.sepay.vn v1 & chong lap moc khi chua gan STK"
+  "updatedAt": "2026-12-25T18:10:49.001Z",
+  "note": "Hardening bao mat & doi soat SePay 26/12: chong gia mao ten Zalo, chong cong trung kep ID+FT, ngan 23 ky tu chong cat duoi Napas, bao ve ck thieu & thua so 0 (500k)"
 }
