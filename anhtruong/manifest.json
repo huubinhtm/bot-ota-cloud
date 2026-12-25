@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261224-1015-cba2f4",
-  "zipSha256": "cba2f45a7271a6ac91f6cd3dfeb10b1adcda720a5f5b9edc469e0c196458cf7d",
-  "encSha256": "3a7c9deb24eb987820ef2d4a2100c2782c6960c0a762b38941ffe616d153bb4b",
-  "sizeBytes": 581889,
-  "encSizeBytes": 581921,
+  "versionId": "20261226-0006-9718af",
+  "zipSha256": "9718afe4c992044ffa9b6bc0a64524cc774e16973d4b65d415c045516a5023c0",
+  "encSha256": "1a9fcd4b42dcd788b8ee80e29e92fa46d26185fc406a6bcd439ca71ad311cfb2",
+  "sizeBytes": 582064,
+  "encSizeBytes": 582096,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-24T03:15:41.592Z",
-  "note": "Debug 24/12 (6 loi ngam): chan nhai loi QTV ('chi co code hop skh tl thoi' + 'day aa' + '50 vao dao km'), chan 'Gui video di' goi tool video tu LLM, lay link card trong reply-to-bot & tranh tai anh thumbnail thua, bat tag xanh @Dph ke ca khi cau da co @QTV"
+  "updatedAt": "2026-12-25T17:06:08.550Z",
+  "note": "Cap nhat 26/12: doi the QR sang mau VietQR chinh chu (VIETQR + napas 247 + MB), rut gon loi nhan chi con 50k token AI (bo VPS & bo ngay/thang/nam), dat lich nhac 3 moc 7/3/0 ngay theo han chuan 24/01/2027 (tu dung ngay khi da chuyen)"
 }
