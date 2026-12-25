@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261226-0041-14a3d5",
-  "zipSha256": "14a3d5a8752d91dce68e58a1dfd1a83231f01f9c8ab4238ecc0dc486fae25c59",
-  "encSha256": "5dddd092ed42483a01e84a080f74a39dbe35d798077f21f2af82f3ad9b8500a5",
-  "sizeBytes": 583196,
-  "encSizeBytes": 583228,
+  "versionId": "20261226-0051-b9d9ad",
+  "zipSha256": "b9d9ad9681f6518c932ae883ae272a010aceb56537d4fa4e80f9be0510b63065",
+  "encSha256": "ee4f25dd91ee7ba099a8a395cd54beb0f64ddd1d8775f13abc612392159e4402",
+  "sizeBytes": 583639,
+  "encSizeBytes": 583671,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-25T17:41:27.725Z",
-  "note": "Cap nhat 26/12: cho AI tu nghi cau nhac & cam on ngan gon tu nhien moi lan gui (khong lap van mau) + fallback mau ngan nhu nguoi that"
+  "updatedAt": "2026-12-25T17:51:15.510Z",
+  "note": "Cap nhat 26/12: them Cach B tu gioi thieu lan dau + fix uu tien cong my.sepay.vn v1 & chong lap moc khi chua gan STK"
 }
