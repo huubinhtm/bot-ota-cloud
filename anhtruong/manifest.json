@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261226-0006-9718af",
-  "zipSha256": "9718afe4c992044ffa9b6bc0a64524cc774e16973d4b65d415c045516a5023c0",
-  "encSha256": "1a9fcd4b42dcd788b8ee80e29e92fa46d26185fc406a6bcd439ca71ad311cfb2",
-  "sizeBytes": 582064,
-  "encSizeBytes": 582096,
+  "versionId": "20261226-0041-14a3d5",
+  "zipSha256": "14a3d5a8752d91dce68e58a1dfd1a83231f01f9c8ab4238ecc0dc486fae25c59",
+  "encSha256": "5dddd092ed42483a01e84a080f74a39dbe35d798077f21f2af82f3ad9b8500a5",
+  "sizeBytes": 583196,
+  "encSizeBytes": 583228,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-25T17:06:08.550Z",
-  "note": "Cap nhat 26/12: doi the QR sang mau VietQR chinh chu (VIETQR + napas 247 + MB), rut gon loi nhan chi con 50k token AI (bo VPS & bo ngay/thang/nam), dat lich nhac 3 moc 7/3/0 ngay theo han chuan 24/01/2027 (tu dung ngay khi da chuyen)"
+  "updatedAt": "2026-12-25T17:41:27.725Z",
+  "note": "Cap nhat 26/12: cho AI tu nghi cau nhac & cam on ngan gon tu nhien moi lan gui (khong lap van mau) + fallback mau ngan nhu nguoi that"
 }
