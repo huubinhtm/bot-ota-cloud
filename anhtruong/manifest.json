@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261226-0110-0633db",
-  "zipSha256": "0633dbbae5afc405a2a470b2c8e0cae265efbfb083730f6c3294f2346842574c",
-  "encSha256": "324292fd100e722d6131da70aaeab1f5da84d978b7ce8ca273718a5c32245252",
-  "sizeBytes": 585700,
-  "encSizeBytes": 585732,
+  "versionId": "20261227-1207-62aa11",
+  "zipSha256": "62aa11d333bb446200eea13796740f6488e322b4dc0238c0a4505d4664fb84ec",
+  "encSha256": "b5a254301fa3f756b575d01404dbe402510dcca06d665eeda2ae47875beaeb57",
+  "sizeBytes": 590226,
+  "encSizeBytes": 590258,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-25T18:10:49.001Z",
-  "note": "Hardening bao mat & doi soat SePay 26/12: chong gia mao ten Zalo, chong cong trung kep ID+FT, ngan 23 ky tu chong cat duoi Napas, bao ve ck thieu & thua so 0 (500k)"
+  "updatedAt": "2026-12-27T05:07:41.180Z",
+  "note": "Cap nhat 27/12 (gop 24-27/12): ep dung HOA/thuong 13 giftcode, tu tat learnnow het han (noel 25/12), sua loi de ten Quang Truong -> Quang Thuan, loc tu rac LLM, fast-path Pc/tespl + nap full KB moi (Do TS, Cooler 26/12, Khu 0, De Zeno, xdl)"
 }
