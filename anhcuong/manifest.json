@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261224-0623-94d300",
-  "zipSha256": "94d3002f01fd0358718351ccbe2195d49e358743bca9537ff4f7d60559528735",
-  "encSha256": "23dc28825eb73deb46491867a61486f8718272f532380d8c3a7942358a9e153b",
-  "sizeBytes": 3186814,
-  "encSizeBytes": 3186846,
+  "versionId": "20261229-2231-68a58a",
+  "zipSha256": "68a58ae284510ae51ae91976210005da1a0595aacdd1f78ab5cf36bd1626c215",
+  "encSha256": "a3b5c665d8da02dfab7baf2006714f1939dd18c66e301bccf0f772b0c7f44bc0",
+  "sizeBytes": 3209923,
+  "encSizeBytes": 3209955,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-23T23:23:35.122Z",
-  "note": "Fix lech tag @mention, chan huy nham lich bao tri, chan learnnow chen @QTV, doi link iOS 3QFt7YMh, them loi dan file PC, nang tone danh da dang yeu & update V2 + Dua Top 29/12"
+  "updatedAt": "2026-12-29T15:31:21.914Z",
+  "note": "Ubuntu 22.04 ready: SePay + VietQR print ma ETC (han 16/01/2027), AI nhan tu nhien + Cach B + 6 lop Fintech, auto-reconnect WebSocket Zalo & fix TDZ gemini-memory"
 }
