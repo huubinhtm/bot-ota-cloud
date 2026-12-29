@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261229-2231-68a58a",
-  "zipSha256": "68a58ae284510ae51ae91976210005da1a0595aacdd1f78ab5cf36bd1626c215",
-  "encSha256": "a3b5c665d8da02dfab7baf2006714f1939dd18c66e301bccf0f772b0c7f44bc0",
-  "sizeBytes": 3209923,
-  "encSizeBytes": 3209955,
+  "versionId": "20261229-2235-8d625a",
+  "zipSha256": "8d625afd4a9bbc621d8423a9cdb86c3d93da7ceb501f7d32e09f42f8684bbc6c",
+  "encSha256": "e2a3bca1d356f50cc7b2fbd08c9e7b0dde0f8b4691cc8a6cd2c13ca067fd3b5b",
+  "sizeBytes": 3209919,
+  "encSizeBytes": 3209951,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-29T15:31:21.914Z",
-  "note": "Ubuntu 22.04 ready: SePay + VietQR print ma ETC (han 16/01/2027), AI nhan tu nhien + Cach B + 6 lop Fintech, auto-reconnect WebSocket Zalo & fix TDZ gemini-memory"
+  "updatedAt": "2026-12-29T15:35:12.711Z",
+  "note": "Ubuntu 22.04 final sync: SePay + VietQR print ETC (han 16/01/2027), AI nhan tu nhien + Cach B + 6 lop Fintech, WS auto-reconnect, fix TDZ gemini-memory & fix instant GitHub HEAD probe"
 }
