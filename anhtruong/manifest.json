@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261230-0948-5ceb25",
-  "zipSha256": "5ceb2590fadfc718b8f1eeef24a2bfc0137571e65cf928470b2684ae686253db",
-  "encSha256": "61ee924754f9932fadddc157e37c42017c42246b385cab5924b0c2167359cfc2",
-  "sizeBytes": 591402,
-  "encSizeBytes": 591434,
+  "versionId": "20261230-0951-b1091a",
+  "zipSha256": "b1091ac01ef2478a5d449e9e4a4e27b6cd079f985f33a9d1fe5f4d0def473a27",
+  "encSha256": "cf9a010c6d368c6b1b95ba04383e9776dc10650200dbc3a53ed80ce3d6d3212c",
+  "sizeBytes": 591479,
+  "encSizeBytes": 591511,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-30T02:48:05.584Z",
-  "note": "Sao luu ma hoa AES-256-GCM thu muc assets chuan bi chuyen VPS sang Ubuntu"
+  "updatedAt": "2026-12-30T02:51:00.590Z",
+  "note": "Sao luu ma hoa AES-256-GCM thu muc assets qua Pinggy (v2)"
 }
