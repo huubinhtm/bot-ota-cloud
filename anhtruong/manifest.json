@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261230-0951-b1091a",
-  "zipSha256": "b1091ac01ef2478a5d449e9e4a4e27b6cd079f985f33a9d1fe5f4d0def473a27",
-  "encSha256": "cf9a010c6d368c6b1b95ba04383e9776dc10650200dbc3a53ed80ce3d6d3212c",
-  "sizeBytes": 591479,
-  "encSizeBytes": 591511,
+  "versionId": "20261230-0952-62aa11",
+  "zipSha256": "62aa11d333bb446200eea13796740f6488e322b4dc0238c0a4505d4664fb84ec",
+  "encSha256": "d6f2bf69addc63127df8ca137208175f2dffa6bc5592bce4011eef932ea18545",
+  "sizeBytes": 590226,
+  "encSizeBytes": 590258,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-30T02:51:00.590Z",
-  "note": "Sao luu ma hoa AES-256-GCM thu muc assets qua Pinggy (v2)"
+  "updatedAt": "2026-12-30T02:52:14.756Z",
+  "note": "Don sach hook backup tam sau khi sao luu 27 file thanh cong — san sang chay Ubuntu 22.04"
 }
