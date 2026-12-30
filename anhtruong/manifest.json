@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261227-1207-62aa11",
-  "zipSha256": "62aa11d333bb446200eea13796740f6488e322b4dc0238c0a4505d4664fb84ec",
-  "encSha256": "b5a254301fa3f756b575d01404dbe402510dcca06d665eeda2ae47875beaeb57",
-  "sizeBytes": 590226,
-  "encSizeBytes": 590258,
+  "versionId": "20261230-0948-5ceb25",
+  "zipSha256": "5ceb2590fadfc718b8f1eeef24a2bfc0137571e65cf928470b2684ae686253db",
+  "encSha256": "61ee924754f9932fadddc157e37c42017c42246b385cab5924b0c2167359cfc2",
+  "sizeBytes": 591402,
+  "encSizeBytes": 591434,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-27T05:07:41.180Z",
-  "note": "Cap nhat 27/12 (gop 24-27/12): ep dung HOA/thuong 13 giftcode, tu tat learnnow het han (noel 25/12), sua loi de ten Quang Truong -> Quang Thuan, loc tu rac LLM, fast-path Pc/tespl + nap full KB moi (Do TS, Cooler 26/12, Khu 0, De Zeno, xdl)"
+  "updatedAt": "2026-12-30T02:48:05.584Z",
+  "note": "Sao luu ma hoa AES-256-GCM thu muc assets chuan bi chuyen VPS sang Ubuntu"
 }
