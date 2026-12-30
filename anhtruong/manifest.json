@@ -1,12 +1,12 @@
 {
   "slot": "anhtruong",
-  "versionId": "20261230-1011-771fc9",
-  "zipSha256": "771fc959d15acd7f96302e930521ae94c20c93f2fa43c4bc131816fe69f20d82",
-  "encSha256": "34cec12e9a5c2c39cf28a837c9e1acb294e92ca86db4d14400c91918557e1d2e",
-  "sizeBytes": 590269,
-  "encSizeBytes": 590301,
+  "versionId": "20261230-1104-2ccd89",
+  "zipSha256": "2ccd894cc6a97048662280f3b045cf66d555154bf77fc8ecf7b4209b78bb8982",
+  "encSha256": "15af2cb2990569ddcfda6c5644c057ec53d2436acc1f9f3ef0ad585bee97db6e",
+  "sizeBytes": 594348,
+  "encSizeBytes": 594380,
   "fileCount": 7,
   "autoApply": true,
-  "updatedAt": "2026-12-30T03:11:26.676Z",
-  "note": "Fix 30/12: sua doc dung luong o cung '/' chuan tren VPS Ubuntu Linux (thay vi 'C:\\' cua Windows)"
+  "updatedAt": "2026-12-30T04:04:32.086Z",
+  "note": "Cap nhat 30/12: sua 6 loi audit nhom (huy lich nhac moi Key + khoa mute, loc ky tu la + cam xung may/tao, cam nang SK Tet 01/01 & 11 code + 4 de tu + MTV 40b, fix .jar J2ME, chan quote 'ne' cua QTV, chan gai tag a Truong & P2P)"
 }
