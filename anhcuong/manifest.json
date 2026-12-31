@@ -1,12 +1,12 @@
 {
   "slot": "anhcuong",
-  "versionId": "20261229-2235-8d625a",
-  "zipSha256": "8d625afd4a9bbc621d8423a9cdb86c3d93da7ceb501f7d32e09f42f8684bbc6c",
-  "encSha256": "e2a3bca1d356f50cc7b2fbd08c9e7b0dde0f8b4691cc8a6cd2c13ca067fd3b5b",
-  "sizeBytes": 3209919,
-  "encSizeBytes": 3209951,
+  "versionId": "20270101-0011-40eefb",
+  "zipSha256": "40eefb7a30fb74665b90eaedf3cfea02ff7d85f47eee2c15debc9ae159d4d38a",
+  "encSha256": "2c32bc335862e5d6efba5f2493e48fb66ebda8a16fab4f8297f0d874fe6d880a",
+  "sizeBytes": 3212887,
+  "encSizeBytes": 3212919,
   "fileCount": 446,
   "autoApply": true,
-  "updatedAt": "2026-12-29T15:35:12.711Z",
-  "note": "Ubuntu 22.04 final sync: SePay + VietQR print ETC (han 16/01/2027), AI nhan tu nhien + Cach B + 6 lop Fintech, WS auto-reconnect, fix TDZ gemini-memory & fix instant GitHub HEAD probe"
+  "updatedAt": "2026-12-31T17:11:20.124Z",
+  "note": "Fix spam ?learnnow code, block retrospective & unconfirmed maintenance broadcasts, add 2027 Top Phao Hoa & Top Nap KB, auto-clean poisoned notes & dead stock PR"
 }
