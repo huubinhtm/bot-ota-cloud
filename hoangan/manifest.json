@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-0032-ff06a2",
-  "zipSha256": "ff06a2ef91bd2c2a24ad81aae93ca6b86a7db27b4ad703c33a4215399a1eb2e1",
-  "encSha256": "c7e41ab118908515a5d2a99d365ca7049deac1885862557ffe5b310bec7e990c",
-  "sizeBytes": 703751,
-  "encSizeBytes": 703783,
+  "versionId": "20270101-0035-2f2e4f",
+  "zipSha256": "2f2e4f4e05fb09c1cbbbe298fcb33e1ef209bbe0982fe07242a6d542cd060d82",
+  "encSha256": "a1d97a53e05ec11a91c1a14bd44099abec73f78e7784a82bf738029c74424601",
+  "sizeBytes": 702159,
+  "encSizeBytes": 702191,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-31T17:32:53.314Z",
-  "note": "One-shot encrypted migration backup export (VPS .129 -> Linux)"
+  "updatedAt": "2026-12-31T17:35:14.830Z",
+  "note": "Clean release after verified VPS .129 migration backup"
 }
