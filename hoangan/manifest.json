@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-0105-6e7e2d",
-  "zipSha256": "6e7e2dad8bc4216fac61a5db9c13cac26076a6c0aaa5d30a7d7779c61e924acf",
-  "encSha256": "fbc3af60c171f70072f74d4ecc1b4f8d005942b07a79f793104912253006dc0d",
-  "sizeBytes": 702184,
-  "encSizeBytes": 702216,
+  "versionId": "20270101-0130-452f53",
+  "zipSha256": "452f536a61e9d369e4020ebc690388f94e6b6192728a0f48beb8eb60284f93ef",
+  "encSha256": "fde81fcf8a276099a2574146e5eb9679524033099b6a635becee9adf899e812d",
+  "sizeBytes": 705878,
+  "encSizeBytes": 705910,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-31T18:05:48.164Z",
-  "note": "Fix Linux fsp.statfs('/') in VPS disk health check for Ubuntu 22.04 (.129)"
+  "updatedAt": "2026-12-31T18:30:14.171Z",
+  "note": "Fix 01/01/2027 Milo (9 loi audit 2 box Xom Nha La & Xom Nha Giau): chan nhan vo tin anh Coi that, sua anti-join-spam chan oan TVM (Huyen Trinh), sua quyen admin nick Coiii (40119670654041255), giu @mention trong ?learnnow & chan nha bay code/admin/vps/bt + ton trong gio ngu, sua VPS Huynh Tam & lo </br>, luoi mute that cho QTV, sua BTC6 SV Bin & nap KB 2027"
 }
