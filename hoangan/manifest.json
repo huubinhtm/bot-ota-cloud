@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-0056-0ca78d",
-  "zipSha256": "0ca78d25649ae15660f3bc954302c689116e85def98bbff0cb3b39141bb28e97",
-  "encSha256": "e88a75e1d16a0ec9cc2b25bb59d9739bc1862c64b922f5bb58eadb24bbb883ae",
-  "sizeBytes": 702154,
-  "encSizeBytes": 702186,
+  "versionId": "20270101-0105-6e7e2d",
+  "zipSha256": "6e7e2dad8bc4216fac61a5db9c13cac26076a6c0aaa5d30a7d7779c61e924acf",
+  "encSha256": "fbc3af60c171f70072f74d4ecc1b4f8d005942b07a79f793104912253006dc0d",
+  "sizeBytes": 702184,
+  "encSizeBytes": 702216,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-31T17:56:26.189Z",
-  "note": "Fix TDZ bug PROMPT_META_CHECKLIST_PATTERNS blocking gemini-memory.json load on boot (VPS .129 Ubuntu 22.04)"
+  "updatedAt": "2026-12-31T18:05:48.164Z",
+  "note": "Fix Linux fsp.statfs('/') in VPS disk health check for Ubuntu 22.04 (.129)"
 }
