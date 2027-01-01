@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-0130-452f53",
-  "zipSha256": "452f536a61e9d369e4020ebc690388f94e6b6192728a0f48beb8eb60284f93ef",
-  "encSha256": "fde81fcf8a276099a2574146e5eb9679524033099b6a635becee9adf899e812d",
-  "sizeBytes": 705878,
-  "encSizeBytes": 705910,
+  "versionId": "20270101-1123-c2bd66",
+  "zipSha256": "c2bd66f07cf624781455e4850f375610bbe8efeca43baee55bcb9262f86bf7eb",
+  "encSha256": "9128eef08e374159e6ec7a34ddff0f7d1bf97050441ff5a18c5ccc0c451ebbef",
+  "sizeBytes": 705990,
+  "encSizeBytes": 706022,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2026-12-31T18:30:14.171Z",
-  "note": "Fix 01/01/2027 Milo (9 loi audit 2 box Xom Nha La & Xom Nha Giau): chan nhan vo tin anh Coi that, sua anti-join-spam chan oan TVM (Huyen Trinh), sua quyen admin nick Coiii (40119670654041255), giu @mention trong ?learnnow & chan nha bay code/admin/vps/bt + ton trong gio ngu, sua VPS Huynh Tam & lo </br>, luoi mute that cho QTV, sua BTC6 SV Bin & nap KB 2027"
+  "updatedAt": "2027-01-01T04:23:44.301Z",
+  "note": "Update 01/01/2027 sang: nap code moi SV Bin chaomung2027bin (CT 30 ngay), xac nhan SV Boo khong x nap Tet Duong & add UID anh Nam (1268499472111827379) vao list_admin VPS .129"
 }
