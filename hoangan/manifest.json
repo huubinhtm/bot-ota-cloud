@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-1308-f93bf5",
-  "zipSha256": "f93bf54dc81bbf29e7d30e505929e811c3e7cbcac086fb0b6b5fc85baccaddb2",
-  "encSha256": "106069e9ea5a28fb6b5703de8e0b4b11799bedba451970ed441eb7e8a45c6f46",
-  "sizeBytes": 706165,
-  "encSizeBytes": 706197,
+  "versionId": "20270101-1315-f43245",
+  "zipSha256": "f43245c8699203ab2562507b00e957a8bf6fc3ec2e456a2947576c876b8ca7b2",
+  "encSha256": "879b9f6522a006317b50732415ff20e1f84fc007ad8f762b39f44d8a9cf3710b",
+  "sizeBytes": 706339,
+  "encSizeBytes": 706371,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2027-01-01T06:08:32.922Z",
-  "note": "Fix ?listadmin an mat Admin Cap Cao va lech avatar Gia Bao khi anh Nam go lenh (giu nguyen role 'Quan tri Cap Cao' khop listadmin-canvas.js)"
+  "updatedAt": "2027-01-01T06:15:21.465Z",
+  "note": "Bo sung nhom lenh phan quyen QTV (?listadmin, ?add qtv, ?remove qtv, ?add, ?remove) vao so tay lenh cua Milo"
 }
