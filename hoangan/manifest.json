@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-1123-c2bd66",
-  "zipSha256": "c2bd66f07cf624781455e4850f375610bbe8efeca43baee55bcb9262f86bf7eb",
-  "encSha256": "9128eef08e374159e6ec7a34ddff0f7d1bf97050441ff5a18c5ccc0c451ebbef",
-  "sizeBytes": 705990,
-  "encSizeBytes": 706022,
+  "versionId": "20270101-1308-f93bf5",
+  "zipSha256": "f93bf54dc81bbf29e7d30e505929e811c3e7cbcac086fb0b6b5fc85baccaddb2",
+  "encSha256": "106069e9ea5a28fb6b5703de8e0b4b11799bedba451970ed441eb7e8a45c6f46",
+  "sizeBytes": 706165,
+  "encSizeBytes": 706197,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2027-01-01T04:23:44.301Z",
-  "note": "Update 01/01/2027 sang: nap code moi SV Bin chaomung2027bin (CT 30 ngay), xac nhan SV Boo khong x nap Tet Duong & add UID anh Nam (1268499472111827379) vao list_admin VPS .129"
+  "updatedAt": "2027-01-01T06:08:32.922Z",
+  "note": "Fix ?listadmin an mat Admin Cap Cao va lech avatar Gia Bao khi anh Nam go lenh (giu nguyen role 'Quan tri Cap Cao' khop listadmin-canvas.js)"
 }
