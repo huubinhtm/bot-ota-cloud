@@ -1,12 +1,12 @@
 {
   "slot": "hoangan",
-  "versionId": "20270101-1315-f43245",
-  "zipSha256": "f43245c8699203ab2562507b00e957a8bf6fc3ec2e456a2947576c876b8ca7b2",
-  "encSha256": "879b9f6522a006317b50732415ff20e1f84fc007ad8f762b39f44d8a9cf3710b",
-  "sizeBytes": 706339,
-  "encSizeBytes": 706371,
+  "versionId": "20270101-1319-5488c1",
+  "zipSha256": "5488c1f32495e15aa6ea97fc5a0f2a4e5cead61f9888a16ec0d4aa8afeeb7522",
+  "encSha256": "197b26c152459a1aa7aaf3b10b5781cef02abd350b5301c1b6a0868ae9d59a39",
+  "sizeBytes": 706516,
+  "encSizeBytes": 706548,
   "fileCount": 18,
   "autoApply": true,
-  "updatedAt": "2027-01-01T06:15:21.465Z",
-  "note": "Bo sung nhom lenh phan quyen QTV (?listadmin, ?add qtv, ?remove qtv, ?add, ?remove) vao so tay lenh cua Milo"
+  "updatedAt": "2027-01-01T06:19:38.660Z",
+  "note": "Fix isBotFeatureOrActionIntent bat 'add qtv' de Milo tra loi dung cu phap + cho phep anh Nam/anh Coi (Admin Cap Cao) dung ?add qtv / ?remove qtv (van khoa cung khong xoa duoc Chu he thong)"
 }
